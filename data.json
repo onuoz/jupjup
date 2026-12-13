@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-13T00:37:23+08:00",
+  "updated": "2026-12-14T00:39:25+08:00",
   "deals": [
     {
       "id": "sg-cdc-jan2026-expiry",
@@ -314,30 +314,6 @@
       }
     },
     {
-      "id": "shinhan-supersol-thanks-2611",
-      "cat": "etc",
-      "region": "kr",
-      "type": "free",
-      "title": "신한 슈퍼SOL 슈퍼감사제, 매일 선물 뽑기",
-      "reward": "마이신한포인트 최대 2,026P + 매일 치킨·피자·커피 쿠폰 랜덤",
-      "desc": "슈퍼SOL 이벤트 화면에서 감사카드를 열면 마이신한포인트를 7~2,026P 중 랜덤으로 한 번 줘요. 12월 13일까지 매일 한 번 오늘의 선물을 뽑으면 치킨·피자·아이스크림·커피 쿠폰이나 포인트가 나와요.",
-      "condition": "만 14세 이상 슈퍼SOL 이용자면 누구나 되고, 노트북·폴드폰 경품 추첨 응모권은 지정 예금·체크카드 가입자에게 따로 줘요.",
-      "start": "2026-11-24",
-      "end": "2026-12-13",
-      "added": "2026-11-26",
-      "url": "https://www.businessplus.kr/news/articleView.html?idxno=120420",
-      "source_url": "https://www.betanews.net/article/view/beta202611240137",
-      "cta": "기사 보기",
-      "abroad": true,
-      "en": {
-        "title": "Shinhan SOL 'Super Thanks' festival: daily gift draws",
-        "reward": "Up to 2,026 My Shinhan Points + daily random chicken, pizza or coffee coupons",
-        "desc": "Open the thank-you card on the Shinhan SOL event screen for a one-time random 7–2,026 My Shinhan Points. Until 13 Dec, draw a daily gift for chicken, pizza, ice cream or coffee coupons, or points.",
-        "condition": "Open to SOL users aged 14+. Tickets for the laptop and Galaxy Fold prize draw go to holders of selected deposits or debit cards.",
-        "cta": "Read article"
-      }
-    },
-    {
       "id": "youthpass-expire-2612",
       "cat": "gov",
       "region": "kr",
@@ -552,36 +528,6 @@
         "desc": "PACX Nights, a free Asian pop-culture festival, runs at the Bayfront Event Space from 23 to 31 Dec, and light artworks are projected on The Fullerton Hotel from 8.30pm to 10.30pm on 26–31 Dec. On 31 Dec, a four-part fireworks show over Marina Bay starts at 10.30pm and runs into the first minutes of 2027.",
         "condition": "PACX capacity may be limited on New Year's Eve, so go early.",
         "cta": "View event info"
-      }
-    },
-    {
-      "id": "kpass-youth-20pct-1201",
-      "cat": "gov",
-      "region": "kr",
-      "type": "info",
-      "title": "12월 1일부터 청소년도 교통비 20% 환급",
-      "desc": "12월 1일부터 만 13~18세도 모두의카드(K-패스)로 대중교통비의 20%를 돌려받을 수 있어요. 카드를 발급받은 뒤 모두의카드 앱이나 누리집에 가입하고 카드를 등록해야 환급이 시작돼요.",
-      "points": [
-        "농협·신한·우리·하나·KB국민·IBK기업 등 카드사에서 13~18세용 선불·체크카드를 발급해요",
-        "20% 정률 환급과 정액형 중 더 많이 돌려받는 쪽이 자동으로 적용돼요",
-        "한 달에 대중교통을 15번 이상 타야 환급 대상이 돼요"
-      ],
-      "badge": "12/1부터",
-      "added": "2026-11-30",
-      "url": "https://korea-pass.kr/",
-      "source_url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148976628",
-      "cta": "모두의카드 누리집",
-      "abroad": false,
-      "en": {
-        "title": "From 1 Dec, teens get 20% back on public transport",
-        "desc": "From 1 Dec, 13–18-year-olds can get 20% of their public transport fares back with the Modu-ui Card (K-Pass). Get a card, sign up on the Modu-ui Card app or website and register the card to start receiving refunds.",
-        "points": [
-          "Card issuers such as NH, Shinhan, Woori, Hana, KB Kookmin and IBK offer prepaid or debit cards for ages 13–18",
-          "You automatically get whichever pays more: the 20% rate or the flat-rate option",
-          "You need at least 15 public transport trips a month to qualify"
-        ],
-        "badge": "From 1 Dec",
-        "cta": "Modu-ui Card website"
       }
     },
     {
@@ -871,30 +817,6 @@
       }
     },
     {
-      "id": "sg-pdd-opening-festival-2612",
-      "cat": "sg",
-      "region": "sg",
-      "type": "free",
-      "title": "펑골 디지털 디스트릭트 개장 축제, 드론 1,600대 쇼 무료",
-      "reward": "무료 입장, 13일 밤 드론 쇼와 로봇 퍼레이드·테크 체험",
-      "desc": "JTC가 여는 펑골 디지털 디스트릭트(펑골 코스트 MRT역) 개장 축제로, 11~13일 오전 10시부터 밤 10시까지 로봇 퍼레이드, 테크 체험, 공연, 스탬프 랠리가 열려요. 13일 저녁 8시 30분에는 드론 1,600대가 세랑군 저수지 위에서 15분 동안 쇼를 해요.",
-      "condition": "누구나 갈 수 있지만 투어와 일부 워크숍은 미리 신청해야 하고, 드론 쇼는 날씨에 따라 바뀔 수 있어요.",
-      "start": "2026-12-11",
-      "end": "2026-12-13",
-      "added": "2026-12-11",
-      "url": "https://www.punggoldigitaldistrict.sg/events/Punggol%20Digital%20District%20Opening%20Festival",
-      "source_url": "https://www.punggoldigitaldistrict.sg/events/Punggol%20Digital%20District%20Drone%20Show",
-      "cta": "축제 보기",
-      "citizen_only": false,
-      "en": {
-        "title": "Punggol Digital District opening festival with a free 1,600-drone show",
-        "reward": "Free entry, a drone show on the 13th, plus robot parades and tech activities",
-        "desc": "JTC's opening festival at Punggol Digital District (Punggol Coast MRT) runs 11–13 Dec, 10am–10pm, with robot parades, tech showcases, performances and a stamp rally. On 13 Dec at 8:30pm, 1,600 drones light up the sky over Serangoon Reservoir for 15 minutes.",
-        "condition": "Open to everyone, but the district tour and some workshops need pre-registration, and the drone show depends on the weather.",
-        "cta": "View festival"
-      }
-    },
-    {
       "id": "sg-esplanade-come-together-2612",
       "cat": "sg",
       "region": "sg",
@@ -962,6 +884,77 @@
         "reward": "Free fireworks and performances (no tickets for the free zones)",
         "desc": "On 31 Dec, The Kallang runs 35 minutes of fireworks in four bursts between 9pm and midnight, and the OCBC Square and Water Sports Centre (Level 2) zones are free. The People's Association also hosts heartland countdowns at Boon Lay, Keat Hong, Nee Soon, Punggol, Tampines and Woodlands, with fireworks at One Punggol, Tampines and Woodlands Waterfront.",
         "condition": "Open to all, but The Kallang's concert and beach club and the Keat Hong heartland event need tickets; timings may change.",
+        "cta": "View event details"
+      }
+    },
+    {
+      "id": "sbiz-voucher-deadline-2612",
+      "cat": "gov",
+      "region": "kr",
+      "type": "free",
+      "title": "소상공인 경영안정 바우처 25만원, 12월 18일 신청 마감",
+      "reward": "공과금·4대 보험료·사업용 차량 연료비에 쓰는 바우처 최대 25만원",
+      "desc": "연매출 1억 400만원 미만 소상공인이면 전기·가스·수도 요금, 4대 보험료 같은 고정비에 쓰는 25만원을 받을 수 있어요. 신청은 12월 18일(금) 오후 6시까지이고, 받은 바우처는 12월 31일까지 써야 해요.",
+      "condition": "2025년 12월 31일 이전에 개업해 지금 영업 중인 국내 소상공인만 받을 수 있고, 예산이 떨어지면 일찍 마감될 수 있어요.",
+      "start": "2026-02-09",
+      "end": "2026-12-18",
+      "added": "2026-12-14",
+      "url": "https://voucher.sbiz24.kr/",
+      "source_url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148959666",
+      "cta": "바우처 신청하기",
+      "abroad": false,
+      "en": {
+        "title": "Small business stability voucher (₩250,000): apply by 18 Dec",
+        "reward": "Up to ₩250,000 for utilities, social insurance and business vehicle fuel",
+        "desc": "Small business owners with annual sales under ₩104 million can get ₩250,000 for fixed costs such as electricity, gas and water bills or social insurance premiums. Applications close at 6pm on Fri 18 Dec, and the voucher must be used by 31 Dec.",
+        "condition": "Only for businesses in Korea opened by 31 Dec 2025 and still operating; it may close early if the budget runs out.",
+        "cta": "Apply for the voucher"
+      }
+    },
+    {
+      "id": "nh-allone-yearend-thanks-2612",
+      "cat": "etc",
+      "region": "kr",
+      "type": "entry",
+      "title": "NH올원뱅크 '올원 연말 감사제', 응모하고 골드바·케이크 추첨",
+      "reward": "골드바 3돈, 닌텐도 스위치2, 투썸 스초생 케이크, 맥도날드 불고기버거 세트 등 (1,706명 추첨)",
+      "desc": "NH올원뱅크 앱 이벤트 페이지에서 응모하면 반클리프 펜던트, 골드바 3돈, 닌텐도 스위치2, 10주년 기프트 박스, 투썸 케이크, 맥도날드 버거 세트를 추첨해요. 한 해 수고한 나에게 격려 댓글을 남기면 320명을 뽑아 메가커피 카페라떼도 줘요.",
+      "condition": "NH올원뱅크를 쓰는 고객이면 누구나 참여할 수 있어요.",
+      "end": "2026-12-31",
+      "added": "2026-12-14",
+      "url": "https://www.mediapen.com/news/view/1143356",
+      "source_url": "https://www.thepublic.kr/news/articleView.html?idxno=330580",
+      "cta": "기사 보기",
+      "abroad": true,
+      "en": {
+        "title": "NH All One Bank year-end thanks event: enter to win a gold bar or cake",
+        "reward": "Gold bar (11.25g), Nintendo Switch 2, Twosome Place cake, McDonald's Bulgogi Burger set and more (1,706 winners)",
+        "desc": "Enter on the event page in the NH All One Bank app for a draw that includes a Van Cleef pendant, a gold bar, Nintendo Switch 2, a 10th-anniversary gift box, Twosome Place cakes and McDonald's burger sets. Leave yourself an encouraging comment for the year and you could also be one of 320 people to get a Mega Coffee café latte.",
+        "condition": "Open to anyone who uses NH All One Bank.",
+        "cta": "Read article"
+      }
+    },
+    {
+      "id": "sg-sentosa-countdown-2027-2612",
+      "cat": "sg",
+      "region": "sg",
+      "type": "free",
+      "title": "센토사 새해 카운트다운, 태민 무료 공연과 두 해변 불꽃놀이",
+      "reward": "무료 카운트다운 공연·해변 영화·자정 불꽃놀이",
+      "desc": "12월 31일 실로소 비치에서 오후 4시부터 무료 'Mediacorp Let's Celebrate 2027'이 열리고 K팝 가수 태민이 헤드라이너로 나와요. 팔라완 비치는 표나 예약 없이 오후 5시부터 해변 영화와 DJ 공연을 하고, 자정에는 두 해변에서 10분씩 동시에 불꽃놀이를 해요.",
+      "condition": "누구나 갈 수 있지만 Coastes·Ola Beach Club 같은 업체 파티는 유료이고, 태민 공연 시간은 아직 안 나왔어요.",
+      "start": "2026-12-31",
+      "end": "2026-12-31",
+      "added": "2026-12-14",
+      "url": "https://www.sentosa.com.sg/countdown",
+      "source_url": "https://www.sentosa.gov.sg/resources/mediacorp-let-s-celebrate-2027--k-pop-icon-taemin-headlines--out-of-this-world--beachfront-countdown/",
+      "cta": "행사 안내 보기",
+      "citizen_only": false,
+      "en": {
+        "title": "Sentosa countdown: free Taemin show and twin-beach fireworks",
+        "reward": "Free countdown show, beach movies and midnight fireworks",
+        "desc": "On 31 Dec, Mediacorp Let's Celebrate 2027 at Siloso Beach is free from 4pm, with K-pop star Taemin headlining. Palawan Beach needs no tickets or bookings, with beach movies from 5pm and a DJ set, and at midnight both beaches launch 10-minute fireworks in sync.",
+        "condition": "Open to all, but third-party parties such as Coastes and Ola Beach Club are ticketed, and Taemin's set time hasn't been announced.",
         "cta": "View event details"
       }
     }
