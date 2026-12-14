@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-14T00:39:25+08:00",
+  "updated": "2026-12-15T00:17:47+08:00",
   "deals": [
     {
       "id": "sg-cdc-jan2026-expiry",
@@ -677,28 +677,6 @@
       }
     },
     {
-      "id": "sg-honeycombers-xmas-giveaway-2612",
-      "cat": "sg",
-      "region": "sg",
-      "type": "entry",
-      "title": "허니콤버스 크리스마스 경품, 호텔 숙박·정수기 추첨",
-      "reward": "파크로열 컬렉션 마리나베이 1박, 정수기, 페이셜·다이닝 바우처 등 총 S$3,600어치 (8명)",
-      "desc": "싱가포르 생활 매체 허니콤버스가 여는 크리스마스 경품 이벤트예요. 페이지의 폼에 정보를 적고 간단한 질문 하나에 답하면 응모돼요.",
-      "condition": "당첨자는 이메일로 연락받고, 경품은 싱가포르에서 직접 받아야 해요.",
-      "end": "2026-12-14",
-      "added": "2026-12-03",
-      "url": "https://thehoneycombers.com/singapore/christmas-giveaway-singapore/",
-      "cta": "응모하러 가기",
-      "citizen_only": false,
-      "en": {
-        "title": "Honeycombers Christmas giveaway: win a hotel stay or a water purifier",
-        "reward": "Prizes worth about S$3,600 in total, incl. a night at PARKROYAL COLLECTION Marina Bay, a water purifier, facial and dining vouchers (8 winners)",
-        "desc": "Singapore lifestyle site Honeycombers is running a Christmas giveaway. Fill in the form on the page and answer one simple question to enter.",
-        "condition": "Winners are notified by email and must be in Singapore to collect their prizes.",
-        "cta": "Enter now"
-      }
-    },
-    {
       "id": "yeogi-cruise-draw-2612",
       "cat": "etc",
       "region": "kr",
@@ -956,6 +934,29 @@
         "desc": "On 31 Dec, Mediacorp Let's Celebrate 2027 at Siloso Beach is free from 4pm, with K-pop star Taemin headlining. Palawan Beach needs no tickets or bookings, with beach movies from 5pm and a DJ set, and at midnight both beaches launch 10-minute fireworks in sync.",
         "condition": "Open to all, but third-party parties such as Coastes and Ola Beach Club are ticketed, and Taemin's set time hasn't been announced.",
         "cta": "View event details"
+      }
+    },
+    {
+      "id": "kakaopay-chapssaltteok-2612",
+      "cat": "kakao",
+      "region": "kr",
+      "type": "free",
+      "title": "카카오페이 '찹쌀떡 숨은 행운 찾기', 만들기만 해도 25P",
+      "reward": "카카오페이포인트 25P, 결과를 공유하면 300P 더",
+      "desc": "카카오페이 이벤트 페이지에서 원하는 속재료를 골라 나만의 찹쌀떡을 만들면 25P를 줘요. 결과를 지인에게 공유하면 300P를 더 받고, 공유받은 사람도 10P를 받아요.",
+      "condition": "카카오페이 이용자 대상이고, 기사에는 '연말까지'로만 나와서 정확한 마감일은 앱에서 확인해 주세요.",
+      "end": "2026-12-31",
+      "added": "2026-12-15",
+      "url": "https://www.ftoday.co.kr/news/articleView.html?idxno=371985",
+      "source_url": "https://www.econovill.com/news/articleView.html?idxno=760711",
+      "cta": "기사 보기",
+      "abroad": true,
+      "en": {
+        "title": "Kakao Pay 'Find Hidden Luck in Chapssaltteok': 25P just for making one",
+        "reward": "25 Kakao Pay points, plus 300P more when you share",
+        "desc": "Pick your fillings on the Kakao Pay event page to make your own chapssaltteok (sticky rice cake) and get 25P. Share the result with a friend for 300P more, and they get 10P too.",
+        "condition": "For Kakao Pay users; reports only say it runs until year-end, so check the exact end date in the app.",
+        "cta": "Read article"
       }
     }
   ],
