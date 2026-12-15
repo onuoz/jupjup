@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-15T00:17:47+08:00",
+  "updated": "2026-12-16T00:45:25+08:00",
   "deals": [
     {
       "id": "sg-cdc-jan2026-expiry",
@@ -50,6 +50,8 @@
       "title": "대한항공·아시아나 마일리지 통합",
       "desc": "12월 17일부터 새로 쌓는 마일리지는 대한항공 스카이패스로 일원화돼요. 기존 아시아나 마일리지는 10년간 따로 유지되고, 원하면 스카이패스로 바꿀 수 있어요.",
       "points": [
+        "스카이패스 없이 아시아나클럽만 있다면 스카이팀 정보 제공 동의를 해야 17일부터 마일리지를 쌓고 쓸 수 있어요",
+        "17일 0시~오전 10시(한국 시각)에는 시스템 점검으로 마일리지 예매·환불·조회가 막혀요 (체크인은 가능)",
         "전환 비율은 탑승 적립분 1대1, 카드·제휴 적립분 1대0.82",
         "전환은 전액만 가능하고 한 번 하면 취소가 안 돼요",
         "통합돼도 기존 유효기간은 늘어나지 않아요"
@@ -64,12 +66,15 @@
         "title": "Korean Air and Asiana miles merge",
         "desc": "From 17 Dec, new miles are earned in Korean Air SKYPASS only. Existing Asiana miles stay separate for 10 years and can be converted to SKYPASS.",
         "points": [
+          "If you only have Asiana Club (no SKYPASS), you must consent to SkyTeam data sharing to earn or use miles from 17 Dec",
+          "From midnight to 10am on 17 Dec (Korea time), mileage booking, refunds and balance checks are down for maintenance (check-in still works)",
           "Conversion: flight miles 1:1, card and partner miles 1:0.82",
           "You must convert the full balance, and it can't be undone",
           "Converting doesn't extend expiry dates"
         ],
         "cta": "Check with Korean Air"
-      }
+      },
+      "source_url": "https://m.flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202609040002530347"
     },
     {
       "id": "musinsa-offline-checkin-2611",
@@ -630,29 +635,6 @@
       }
     },
     {
-      "id": "hanabank-gd-card-alert-2612",
-      "cat": "etc",
-      "region": "kr",
-      "type": "entry",
-      "title": "하나원큐 나라사랑카드 G-DRAGON 에디션 알림 신청하고 추첨",
-      "reward": "아이패드 프로 13(1명), 외식 이용권 20만 원(3명), 메가MGC커피 쿠폰(500명)",
-      "desc": "하나원큐 앱 이벤트 페이지에서 '알림 받기'만 누르면 응모돼요. 카드 출시일에 문자로 안내가 와요.",
-      "condition": "하나원큐에 로그인할 수 있는 하나은행 고객이어야 하고, 카드 발급은 필요 없어요.",
-      "end": "2026-12-15",
-      "added": "2026-12-02",
-      "url": "https://www.newswhoplus.com/news/articleView.html?idxno=75925",
-      "source_url": "https://www.seoultimes.news/news/article.html?no=2000102938",
-      "cta": "기사 보기",
-      "abroad": true,
-      "en": {
-        "title": "Hana 1Q: sign up for the G-DRAGON card alert and enter a draw",
-        "reward": "iPad Pro 13 (1), ₩200,000 dining pass (3), Mega MGC Coffee coupon (500)",
-        "desc": "Just tap 'Get notified' on the event page in the Hana 1Q app to enter. You'll get a text on the card's launch day.",
-        "condition": "You need a Hana Bank login for Hana 1Q; no card application is required.",
-        "cta": "Read article"
-      }
-    },
-    {
       "id": "sg-ikea-vinterland-2612",
       "cat": "sg",
       "region": "sg",
@@ -957,6 +939,29 @@
         "desc": "Pick your fillings on the Kakao Pay event page to make your own chapssaltteok (sticky rice cake) and get 25P. Share the result with a friend for 300P more, and they get 10P too.",
         "condition": "For Kakao Pay users; reports only say it runs until year-end, so check the exact end date in the app.",
         "cta": "Read article"
+      }
+    },
+    {
+      "id": "sg-nationalmuseum-bts-2612",
+      "cat": "sg",
+      "region": "sg",
+      "type": "free",
+      "title": "국립박물관 BTS 무료 행사, 16일부터 외벽 조명·18일 랜덤플레이댄스",
+      "reward": "외벽 라이트업·랜덤플레이댄스·댄스 미러 무료",
+      "desc": "싱가포르 국립박물관 외벽이 12월 16일부터 23일까지 매일 저녁 7시 30분~자정에 BTS THE CITY ARIRANG 조명으로 바뀌어요. 18일(금) 저녁 7시 30분~9시 30분에는 앞 잔디밭에서 K팝 랜덤플레이댄스가 열리고, 1층 댄스 미러는 12월 31일까지 매일 오전 10시~저녁 7시에 해볼 수 있어요.",
+      "condition": "세 가지 모두 무료이고 예약 없이 바로 가면 돼요.",
+      "start": "2026-12-01",
+      "end": "2026-12-31",
+      "added": "2026-12-16",
+      "url": "https://www.nationalmuseum.nhb.gov.sg/whats-on/programme/bts-the-city-arirang/events",
+      "cta": "행사 안내 보기",
+      "citizen_only": false,
+      "en": {
+        "title": "Free BTS events at the National Museum: façade lights from 16 Dec, random play dance on 18 Dec",
+        "reward": "Free façade light-up, random play dance and Dance Mirror",
+        "desc": "The National Museum of Singapore's façade lights up for BTS THE CITY ARIRANG from 16 to 23 Dec, 7.30pm to midnight. A K-pop random play dance takes over the Front Lawn on Fri 18 Dec, 7.30pm to 9.30pm, and the Level 1 Dance Mirror is open 10am to 7pm daily until 31 Dec.",
+        "condition": "All three are free with no registration required.",
+        "cta": "View event details"
       }
     }
   ],
