@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-16T00:45:25+08:00",
+  "updated": "2026-12-17T00:38:16+08:00",
   "deals": [
     {
       "id": "sg-cdc-jan2026-expiry",
@@ -23,24 +23,6 @@
         "desc": "CDC Vouchers 2026 (January) and SG60 Vouchers can't be used after 31 Dec. The June S$500 tranche lasts until end-2027, so spend the January ones first.",
         "condition": "For Singapore citizens. Claim by logging in with Singpass.",
         "cta": "How to claim"
-      }
-    },
-    {
-      "id": "oz-staralliance-exit",
-      "cat": "air",
-      "type": "info",
-      "title": "아시아나 스타얼라이언스 탈퇴",
-      "desc": "아시아나가 12월 16일 스타얼라이언스를 떠나 스카이팀으로 넘어가요. 아시아나 마일리지로 유나이티드나 루프트한자 같은 제휴사 좌석을 쓸 계획이 있었다면 그 전에 확인해 두세요.",
-      "end": "2026-12-16",
-      "added": "2026-11-21",
-      "url": "https://flyasiana.com",
-      "cta": "아시아나에서 확인",
-      "region": "kr",
-      "abroad": true,
-      "en": {
-        "title": "Asiana leaves Star Alliance",
-        "desc": "Asiana leaves Star Alliance on 16 Dec and moves to SkyTeam. If you planned to use Asiana miles on partners like United or Lufthansa, check before then.",
-        "cta": "Check with Asiana"
       }
     },
     {
@@ -463,29 +445,6 @@
         "desc": "The PokéXciting! Stage at Changi T3 (public area, Level 2) puts on a light and snow show every evening. Shows are at 7.30pm and 8.30pm Mon–Thu, with an extra 9.30pm show Fri–Sun, and anyone can watch without a flight, purchase or registration.",
         "condition": "The snow show and photo spots are free; Pokémon premiums (S$60 spend) and the Memory Challenge (S$100 spend) need a purchase.",
         "cta": "View event"
-      }
-    },
-    {
-      "id": "goodprice-survey-2611",
-      "cat": "gov",
-      "region": "kr",
-      "type": "entry",
-      "title": "착한가격업소 만족도 설문하고 상품권 추첨",
-      "reward": "추첨 100명 편의점 모바일 상품권 5천 원, 우수 의견 3명 아이스크림 상품권 1만 원",
-      "desc": "정부 착한가격업소 누리집이 5분 정도 걸리는 이용자 만족도 설문을 받아요. 설문을 마치고 개인정보 수집·이용에 동의하면 추첨 대상이 돼요.",
-      "condition": "상품권은 설문에 적은 휴대전화 번호로 보내고, 당첨자는 12월 중 누리집 공지사항에 올라와요.",
-      "start": "2026-11-19",
-      "end": "2026-12-16",
-      "added": "2026-11-29",
-      "url": "https://www.goodprice.go.kr/cmnt/boardInfo.do?bbsId=BBSCTT_00101&bbscttSn=68",
-      "cta": "설문 공지 보기",
-      "abroad": true,
-      "en": {
-        "title": "Good Price Shops survey: enter a gift-voucher draw",
-        "reward": "₩5,000 convenience-store mobile voucher for 100 people by draw; ₩10,000 ice-cream voucher for 3 best comments",
-        "desc": "The government's Good Price Shops website is running a 5-minute user satisfaction survey. Finish it and agree to the personal-data consent to enter the draw.",
-        "condition": "Vouchers go to the phone number you enter in the survey, and winners are posted on the site's notice board in December.",
-        "cta": "View survey notice"
       }
     },
     {
@@ -962,6 +921,54 @@
         "desc": "The National Museum of Singapore's façade lights up for BTS THE CITY ARIRANG from 16 to 23 Dec, 7.30pm to midnight. A K-pop random play dance takes over the Front Lawn on Fri 18 Dec, 7.30pm to 9.30pm, and the Level 1 Dance Mirror is open 10am to 7pm daily until 31 Dec.",
         "condition": "All three are free with no registration required.",
         "cta": "View event details"
+      }
+    },
+    {
+      "id": "sg-frx-merry-surprises-2612",
+      "cat": "sg",
+      "region": "sg",
+      "type": "free",
+      "title": "프레이저스 몰 앱(FRx) 매일 무료 카드 뽑기",
+      "reward": "FRx 포인트(총 200만 포인트 이상) 또는 스즈키 e VITARA 자동차 추첨권",
+      "desc": "FRx 앱 첫 화면 배너에서 하루 한 번 체크인하면 카드 6장 중 하나를 골라 바로 상품을 확인해요. 코즈웨이 포인트, 탐피네스 1 같은 프레이저스 쇼핑몰에서 '오늘의 아이템' QR을 찍으면 하루 한 번 더 뽑을 수 있어요.",
+      "condition": "만 18세 이상 싱가포르 거주자면 무료 가입만으로 참여할 수 있고, 추첨 경품은 국민·영주권자·취업비자 소지자만 받을 수 있어요.",
+      "start": "2026-11-13",
+      "end": "2026-12-31",
+      "added": "2026-12-17",
+      "url": "https://www.frasersexperience.com/whats-on/promotions/merry-little-surprises",
+      "source_url": "https://www.frasersexperience.com/whats-on/promotions/christmas-2026-terms-and-conditions",
+      "cta": "게임 안내 보기",
+      "citizen_only": false,
+      "en": {
+        "title": "Frasers malls app (FRx): free daily card pick",
+        "reward": "FRx Points (over 2 million in total) or lucky draw chances for a Suzuki e VITARA",
+        "desc": "Check in once a day from the banner on the FRx app home page and pick one of six cards for an instant prize. Scan the 'Item of the Day' QR code at a Frasers mall such as Causeway Point or Tampines 1 for one more play a day.",
+        "condition": "Free for Singapore residents aged 18 and above who sign up; the lucky draw is only for citizens, PRs and work pass holders.",
+        "cta": "View game details"
+      }
+    },
+    {
+      "id": "musinsa-beauty-switch-2612",
+      "cat": "shop",
+      "region": "kr",
+      "type": "free",
+      "title": "무신사 뷰티 '갈아타영', 올리브영 등급 인증하고 5천 원",
+      "reward": "무신사머니 5,000원 교환권(선착순), 뷰티 할인 쿠폰팩 최대 5만 1천 원",
+      "desc": "무신사 앱 이벤트 페이지에서 올리브영 회원 등급을 인증하면 등급과 상관없이 쿠폰팩을 줘요. 무신사머니 교환권은 2027년 1월 31일까지 등록해서 써야 해요.",
+      "condition": "무신사 회원이 앱에서만 참여할 수 있고, 무신사머니는 선착순이라 이미 끝났을 수 있으며 쿠폰팩은 뷰티 상품을 살 때 쓰는 할인 쿠폰이에요.",
+      "start": "2026-12-14",
+      "end": "2026-12-24",
+      "added": "2026-12-17",
+      "url": "https://www.musinsa.com/content/1572526002978298007",
+      "source_url": "https://zdnet.co.kr/view/?no=20261214203438",
+      "cta": "이벤트 보기",
+      "abroad": true,
+      "en": {
+        "title": "Musinsa Beauty switch promo: verify your Olive Young tier for ₩5,000",
+        "reward": "₩5,000 Musinsa Money voucher (first come, first served) and beauty coupons worth up to ₩51,000",
+        "desc": "Verify your Olive Young membership tier on the event page in the Musinsa app and get a coupon pack, whatever your tier. The Musinsa Money voucher must be registered and used by 31 Jan 2027.",
+        "condition": "Musinsa members only, in the app; the Musinsa Money is first come, first served and may already be gone, and the coupons are discounts on beauty purchases.",
+        "cta": "View promotion"
       }
     }
   ],
