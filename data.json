@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-17T00:38:16+08:00",
+  "updated": "2026-12-18T00:37:43+08:00",
   "deals": [
     {
       "id": "sg-cdc-jan2026-expiry",
@@ -24,39 +24,6 @@
         "condition": "For Singapore citizens. Claim by logging in with Singpass.",
         "cta": "How to claim"
       }
-    },
-    {
-      "id": "kal-oz-merge",
-      "cat": "air",
-      "type": "info",
-      "title": "대한항공·아시아나 마일리지 통합",
-      "desc": "12월 17일부터 새로 쌓는 마일리지는 대한항공 스카이패스로 일원화돼요. 기존 아시아나 마일리지는 10년간 따로 유지되고, 원하면 스카이패스로 바꿀 수 있어요.",
-      "points": [
-        "스카이패스 없이 아시아나클럽만 있다면 스카이팀 정보 제공 동의를 해야 17일부터 마일리지를 쌓고 쓸 수 있어요",
-        "17일 0시~오전 10시(한국 시각)에는 시스템 점검으로 마일리지 예매·환불·조회가 막혀요 (체크인은 가능)",
-        "전환 비율은 탑승 적립분 1대1, 카드·제휴 적립분 1대0.82",
-        "전환은 전액만 가능하고 한 번 하면 취소가 안 돼요",
-        "통합돼도 기존 유효기간은 늘어나지 않아요"
-      ],
-      "end": "2026-12-17",
-      "added": "2026-11-21",
-      "url": "https://www.koreanair.com",
-      "cta": "대한항공에서 확인",
-      "region": "kr",
-      "abroad": true,
-      "en": {
-        "title": "Korean Air and Asiana miles merge",
-        "desc": "From 17 Dec, new miles are earned in Korean Air SKYPASS only. Existing Asiana miles stay separate for 10 years and can be converted to SKYPASS.",
-        "points": [
-          "If you only have Asiana Club (no SKYPASS), you must consent to SkyTeam data sharing to earn or use miles from 17 Dec",
-          "From midnight to 10am on 17 Dec (Korea time), mileage booking, refunds and balance checks are down for maintenance (check-in still works)",
-          "Conversion: flight miles 1:1, card and partner miles 1:0.82",
-          "You must convert the full balance, and it can't be undone",
-          "Converting doesn't extend expiry dates"
-        ],
-        "cta": "Check with Korean Air"
-      },
-      "source_url": "https://m.flyasiana.com/C/KR/KO/customer/notice/detail?id=CM202609040002530347"
     },
     {
       "id": "musinsa-offline-checkin-2611",
@@ -229,29 +196,33 @@
       "region": "kr",
       "type": "info",
       "title": "2016년에 쌓은 항공 마일리지, 12월 31일 소멸",
-      "desc": "대한항공·아시아나 마일리지는 유효기간이 10년이라 2016년에 탑승하거나 적립한 마일리지가 올해 12월 31일(한국 시각)에 사라져요. 앱에서 소멸 예정 마일리지를 확인하고 그 전에 써두세요.",
+      "desc": "대한항공·아시아나 마일리지는 유효기간이 10년이라 2016년에 탑승하거나 적립한 마일리지가 올해 12월 31일(한국 시각)이 지나면 사라져요. 대한항공 앱이나 홈페이지의 [마이페이지 > 보유 마일리지]에서 소멸 예정 마일리지를 확인하고 그 전에 써두세요.",
       "points": [
         "소멸된 마일리지는 돌려받을 수 없어요",
+        "12월 17일 통합 뒤에는 아시아나 마일리지도 대한항공 계정에 따로 보관되고, 원래 유효기간이 그대로예요",
+        "아시아나 마일리지를 스카이패스로 바꿔도 유효기간은 안 늘어나고, 한 번 바꾸면 취소가 안 돼요 (탑승 적립 1대1, 제휴 적립 1대0.82)",
         "아시아나 다이아몬드 이상 회원은 유효기간이 12년이에요",
         "가족 합산은 승인까지 며칠 걸리니 미리 등록하세요",
-        "항공권이 부담되면 캐시앤마일즈나 제휴 상품권으로 소액도 쓸 수 있어요"
+        "항공권이 부담되면 캐시앤마일즈로 소액도 쓸 수 있어요"
       ],
       "end": "2026-12-31",
       "added": "2026-11-25",
-      "url": "https://flyasiana.com/C/KR/KO/contents/mileage-expiration-dates",
-      "source_url": "https://www.imaeil.com/page/view/2026101310091075828",
-      "cta": "유효기간 보기",
+      "url": "https://www.koreanair.com/contents/footer/customer-support/notice/2026/2612-mileage-expiration",
+      "source_url": "https://www.koreanair.com/contents/merger/asiana-miles",
+      "cta": "소멸 공지 보기",
       "abroad": true,
       "en": {
         "title": "Airline miles earned in 2016 expire on 31 Dec",
-        "desc": "Korean Air and Asiana miles are valid for 10 years, so miles from flights or earnings in 2016 expire on 31 Dec (Korea time). Check your expiring miles in the app and use them before then.",
+        "desc": "Korean Air and Asiana miles are valid for 10 years, so miles from flights or earnings in 2016 expire after 31 Dec (Korea time). Check your expiring miles under My Page in the Korean Air app or website and use them before then.",
         "points": [
           "Expired miles can't be restored",
+          "Since the 17 Dec merger, Asiana miles sit separately in your Korean Air account with their original expiry dates",
+          "Converting Asiana miles to SKYPASS doesn't extend expiry and can't be undone (flight miles 1:1, partner miles 1:0.82)",
           "Asiana Diamond members and above get 12 years of validity",
           "Family mileage pooling takes a few days to approve, so register early",
-          "If a ticket is too much, Cash & Miles or partner vouchers let you use small amounts"
+          "If a ticket is too much, Cash & Miles lets you use small amounts"
         ],
-        "cta": "See validity rules"
+        "cta": "View expiry notice"
       }
     },
     {
@@ -765,7 +736,7 @@
       "type": "free",
       "title": "하나원큐 놀이터 연말 선물 뽑기, 매주 100% 당첨",
       "reward": "투썸 떠먹는 스초생, 2027 재정 운세 쿠폰, 랜덤 캐시 중 하나",
-      "desc": "하나원큐 이벤트 페이지에서 [연말 선물 뽑기]를 누르면 선물 하나가 바로 당첨돼요. 12월 27일까지 주마다 한 번씩 최대 3번 뽑을 수 있고, 1주차는 13일(일)까지예요.",
+      "desc": "하나원큐 이벤트 페이지에서 [연말 선물 뽑기]를 누르면 선물 하나가 바로 당첨돼요. 일주일에 한 번씩 뽑을 수 있고, 2주차는 12월 20일(일)까지, 마지막 3주차는 21~27일이에요.",
       "condition": "만 14세 이상이면서 하나원큐 이용 등록과 돈통이 있고 놀이터를 구독한 손님만 참여할 수 있어요.",
       "start": "2026-12-07",
       "end": "2026-12-27",
@@ -777,7 +748,7 @@
       "en": {
         "title": "Hana 1Q Playground year-end gift draw: a guaranteed prize every week",
         "reward": "One of: Twosome Place strawberry choco cake cup, a 2027 money-fortune coupon, or random cash",
-        "desc": "Tap [Year-end gift draw] on the Hana 1Q event page and you instantly win one gift. You can draw once a week, up to 3 times, until 27 Dec; week 1 ends on Sun 13 Dec.",
+        "desc": "Tap [Year-end gift draw] on the Hana 1Q event page and you instantly win one gift. You can draw once a week: week 2 ends on Sun 20 Dec, and the final week runs 21 to 27 Dec.",
         "condition": "For Hana 1Q customers aged 14+ who have completed app registration, hold a Dontong account and subscribe to Playground.",
         "cta": "View event"
       }
@@ -969,6 +940,29 @@
         "desc": "Verify your Olive Young membership tier on the event page in the Musinsa app and get a coupon pack, whatever your tier. The Musinsa Money voucher must be registered and used by 31 Jan 2027.",
         "condition": "Musinsa members only, in the app; the Musinsa Money is first come, first served and may already be gone, and the coupons are discounts on beauty purchases.",
         "cta": "View promotion"
+      }
+    },
+    {
+      "id": "epic-holiday-free-games-2612",
+      "cat": "etc",
+      "region": "global",
+      "type": "free",
+      "title": "에픽게임즈 연말 무료 게임, 하루에 하나씩 공개",
+      "reward": "유료 PC 게임 무료 소장 (12월 18일치는 My Time at Sandrock)",
+      "desc": "에픽게임즈 스토어가 홀리데이 세일 동안 유료 게임을 무료로 풀고 있어요. 12월 18일부터는 싱가포르 자정(한국 새벽 1시)마다 게임이 바뀌니, 하루 안에 받아두면 계속 내 거예요.",
+      "condition": "무료 계정만 있으면 카드 없이 아이폰 브라우저로도 받아둘 수 있지만 플레이는 PC에서 해야 하고, 매일 공개가 언제 끝나는지는 공식 발표가 없어요 (세일은 1월 7일까지).",
+      "start": "2026-12-10",
+      "end": "2027-01-07",
+      "added": "2026-12-18",
+      "url": "https://store.epicgames.com/free-games",
+      "source_url": "https://store.epicgames.com/sales-and-specials/holiday-sale",
+      "cta": "오늘의 무료 게임 보기",
+      "en": {
+        "title": "Epic Games holiday giveaway: a new free game each day",
+        "reward": "Paid PC games to keep for free (18 Dec: My Time at Sandrock)",
+        "desc": "The Epic Games Store is giving away paid games during its Holiday Sale. From 18 Dec the free game changes at midnight Singapore time (1am Korea), and anything you claim within the day is yours to keep.",
+        "condition": "All you need is a free account: no card, and you can claim from your iPhone browser, though you need a PC to play. Epic hasn't said when the daily drops end (the sale runs until 7 Jan).",
+        "cta": "See today's free game"
       }
     }
   ],
