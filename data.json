@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-18T00:37:43+08:00",
+  "updated": "2026-12-19T00:22:13+08:00",
   "deals": [
     {
       "id": "sg-cdc-jan2026-expiry",
@@ -778,30 +778,6 @@
       }
     },
     {
-      "id": "sbiz-voucher-deadline-2612",
-      "cat": "gov",
-      "region": "kr",
-      "type": "free",
-      "title": "소상공인 경영안정 바우처 25만원, 12월 18일 신청 마감",
-      "reward": "공과금·4대 보험료·사업용 차량 연료비에 쓰는 바우처 최대 25만원",
-      "desc": "연매출 1억 400만원 미만 소상공인이면 전기·가스·수도 요금, 4대 보험료 같은 고정비에 쓰는 25만원을 받을 수 있어요. 신청은 12월 18일(금) 오후 6시까지이고, 받은 바우처는 12월 31일까지 써야 해요.",
-      "condition": "2025년 12월 31일 이전에 개업해 지금 영업 중인 국내 소상공인만 받을 수 있고, 예산이 떨어지면 일찍 마감될 수 있어요.",
-      "start": "2026-02-09",
-      "end": "2026-12-18",
-      "added": "2026-12-14",
-      "url": "https://voucher.sbiz24.kr/",
-      "source_url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148959666",
-      "cta": "바우처 신청하기",
-      "abroad": false,
-      "en": {
-        "title": "Small business stability voucher (₩250,000): apply by 18 Dec",
-        "reward": "Up to ₩250,000 for utilities, social insurance and business vehicle fuel",
-        "desc": "Small business owners with annual sales under ₩104 million can get ₩250,000 for fixed costs such as electricity, gas and water bills or social insurance premiums. Applications close at 6pm on Fri 18 Dec, and the voucher must be used by 31 Dec.",
-        "condition": "Only for businesses in Korea opened by 31 Dec 2025 and still operating; it may close early if the budget runs out.",
-        "cta": "Apply for the voucher"
-      }
-    },
-    {
       "id": "nh-allone-yearend-thanks-2612",
       "cat": "etc",
       "region": "kr",
@@ -948,7 +924,7 @@
       "region": "global",
       "type": "free",
       "title": "에픽게임즈 연말 무료 게임, 하루에 하나씩 공개",
-      "reward": "유료 PC 게임 무료 소장 (12월 18일치는 My Time at Sandrock)",
+      "reward": "유료 PC 게임 무료 소장 (매일 새 게임 공개)",
       "desc": "에픽게임즈 스토어가 홀리데이 세일 동안 유료 게임을 무료로 풀고 있어요. 12월 18일부터는 싱가포르 자정(한국 새벽 1시)마다 게임이 바뀌니, 하루 안에 받아두면 계속 내 거예요.",
       "condition": "무료 계정만 있으면 카드 없이 아이폰 브라우저로도 받아둘 수 있지만 플레이는 PC에서 해야 하고, 매일 공개가 언제 끝나는지는 공식 발표가 없어요 (세일은 1월 7일까지).",
       "start": "2026-12-10",
@@ -959,10 +935,33 @@
       "cta": "오늘의 무료 게임 보기",
       "en": {
         "title": "Epic Games holiday giveaway: a new free game each day",
-        "reward": "Paid PC games to keep for free (18 Dec: My Time at Sandrock)",
+        "reward": "Paid PC games to keep for free (a new one each day)",
         "desc": "The Epic Games Store is giving away paid games during its Holiday Sale. From 18 Dec the free game changes at midnight Singapore time (1am Korea), and anything you claim within the day is yours to keep.",
         "condition": "All you need is a free account: no card, and you can claim from your iPhone browser, though you need a PC to play. Epic hasn't said when the daily drops end (the sale runs until 7 Jan).",
         "cta": "See today's free game"
+      }
+    },
+    {
+      "id": "11st-yearend-settlement-2612",
+      "cat": "shop",
+      "region": "kr",
+      "type": "free",
+      "title": "11번가 '연말정산', 올해 산 적 있으면 응모만 해도 포인트",
+      "reward": "11페이 포인트 최대 5만 P (5종 중 하나 무작위, 참여자 모두 지급)",
+      "desc": "11번가 이벤트 페이지에서 응모 버튼만 누르면 5만·1만·5천 P 등 5종 중 하나의 11페이 포인트를 무작위로 받아요. 올해 주문한 날 수와 가장 많이 주문한 날 같은 내 쇼핑 기록도 같이 볼 수 있어요.",
+      "condition": "올해 1~11월에 11번가에서 한 번이라도 산 회원이면 금액과 상관없이 새로 사지 않고 참여할 수 있어요.",
+      "end": "2026-12-31",
+      "added": "2026-12-19",
+      "url": "https://www.viva100.com/article/20261214500054",
+      "source_url": "https://www.insightkorea.co.kr/news/articleView.html?idxno=261215",
+      "cta": "기사 보기",
+      "abroad": true,
+      "en": {
+        "title": "11st 'Year-End Settlement': points just for entering if you shopped this year",
+        "reward": "Up to 50,000 11Pay points (one of 5 amounts at random; every entrant gets some)",
+        "desc": "Tap the entry button on the 11st event page to get one of five 11Pay point amounts at random, such as 50,000, 10,000 or 5,000. The page also shows your shopping year in review, like how many days you ordered and your busiest order day.",
+        "condition": "Any 11st member who bought at least once from January to November this year can join, with no new purchase and no minimum spend.",
+        "cta": "Read article"
       }
     }
   ],
