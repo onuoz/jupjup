@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-19T00:22:13+08:00",
+  "updated": "2026-12-20T00:29:15+08:00",
   "deals": [
     {
       "id": "sg-cdc-jan2026-expiry",
@@ -1833,6 +1833,78 @@
         ],
         "tip": "Transfers to KrisFlyer must be made within 21 days of earning, and miles left in the app expire after about six months.",
         "cta": "Get the app"
+      }
+    },
+    {
+      "id": "sg-sbg-free-tours",
+      "region": "sg",
+      "citizen_only": false,
+      "group": "free",
+      "icon": "🌿",
+      "title": "보타닉 가든 무료 가이드 투어",
+      "tagline": "토요일 아침 해설사와 걷는 무료 정원 투어",
+      "saving": "가이드 투어 S$0",
+      "cost": "무료 (난초원 투어만 입장료 별도)",
+      "desc": "싱가포르 보타닉 가든에서 매주 토요일(다섯째 토요일 제외) 자원봉사 해설사가 우림, 힐링 가든, 헤리티지 코스 등을 걸으며 설명해 주는 투어가 무료예요. 미리 예약하지 않고 시작 15분 전에 집결지에서 등록하면 돼요.",
+      "how": [
+        "공식 페이지에서 그 주 토요일 코스를 확인해요 (예: 첫째 주 우림·힐링 가든, 셋째 주 헤리티지)",
+        "시작 15분 전에 집결지 서비스 데스크에 가서 등록해요",
+        "인원이 차면 마감되니 일찍 도착해요"
+      ],
+      "tip": "홀수 달 넷째 토요일 오전 9시에는 국립 난초원 한국어 투어도 있어요. 난초원 투어는 입장료를 따로 내야 해요.",
+      "url": "https://sbg.nparks.gov.sg/events/guided-tours/",
+      "cta": "투어 일정 보기",
+      "source_url": "https://nparks.gov.sg/sbg/visit-us/guided-tours",
+      "added": "2026-12-20",
+      "en": {
+        "title": "Free guided tours at the Botanic Gardens",
+        "tagline": "Free Saturday-morning garden walks with volunteer guides",
+        "saving": "S$0 guided tour",
+        "cost": "Free (Orchid Garden tours need an admission ticket)",
+        "desc": "Every Saturday except the 5th, volunteer guides lead free walking tours of the Singapore Botanic Gardens, covering spots like the Rain Forest, Healing Garden and heritage trail. No advance booking: just register at the meeting point 15 minutes before the start.",
+        "how": [
+          "Check the official page for that Saturday's route (e.g. Rain Forest and Healing Garden on the 1st, Heritage on the 3rd)",
+          "Register at the meeting-point service desk 15 minutes before the start",
+          "Arrive early, as group sizes are capped"
+        ],
+        "tip": "On the 4th Saturday of odd-numbered months there's a 9am National Orchid Garden tour in Korean. Orchid Garden tours require paying admission.",
+        "cta": "See tour schedule"
+      }
+    },
+    {
+      "id": "sg-esplanade-free-shows",
+      "region": "sg",
+      "citizen_only": false,
+      "group": "free",
+      "icon": "🎶",
+      "title": "에스플러네이드 무료 공연",
+      "tagline": "매일 저녁 무료 공연, 주말엔 바닷가 야외무대",
+      "saving": "공연 관람 S$0",
+      "cost": "무료",
+      "desc": "에스플러네이드는 매일 무료 공연을 여는 몇 안 되는 공연장이에요. 저녁엔 실내 콘코스에서, 금·토·일 저녁엔 마리나 베이를 배경으로 한 야외극장에서 공연이 열려요.",
+      "how": [
+        "공식 홈페이지에서 무료 공연 일정을 확인해요",
+        "시간에 맞춰 콘코스나 야외극장(DBS Foundation Outdoor Theatre)으로 가요",
+        "공연 전후로 4층 옥상 테라스에서 마리나 베이 야경도 무료로 봐요"
+      ],
+      "tip": "옥상 테라스는 에스플러네이드 몰 엘리베이터로 4층에 올라가면 나와요. 야외 공연은 날씨에 따라 바뀔 수 있어요.",
+      "url": "https://www.esplanade.com/whats-on/festivals-and-series/free-programmes",
+      "cta": "무료 공연 보기",
+      "source_url": "https://www.esplanade.com/visit-esplanade/visitor-guide/explore/esplanade-for-tourists",
+      "added": "2026-12-20",
+      "en": {
+        "title": "Free performances at Esplanade",
+        "tagline": "Free shows every evening, plus weekend waterfront stage",
+        "saving": "S$0 per show",
+        "cost": "Free",
+        "desc": "Esplanade is one of the few arts centres that puts on free performances every day. Shows run in the indoor Concourse in the evenings, and at the waterfront Outdoor Theatre with Marina Bay views on Friday to Sunday evenings.",
+        "how": [
+          "Check the free programme schedule on the official site",
+          "Head to the Concourse or the DBS Foundation Outdoor Theatre at showtime",
+          "Before or after, enjoy Marina Bay views from the free Level 4 roof terrace"
+        ],
+        "tip": "Take the lift in Esplanade Mall to Level 4 for the roof terrace. Outdoor shows may change with the weather.",
+        "cta": "See free shows"
       }
     }
   ]
