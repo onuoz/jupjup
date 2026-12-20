@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-20T00:29:15+08:00",
+  "updated": "2026-12-21T00:32:32+08:00",
   "deals": [
     {
       "id": "sg-cdc-jan2026-expiry",
@@ -348,30 +348,6 @@
       }
     },
     {
-      "id": "sg-cablecar-free-sentosa-2611",
-      "cat": "sg",
-      "region": "sg",
-      "type": "free",
-      "title": "센토사 케이블카(센토사 라인) 아침 무료 탑승",
-      "reward": "센토사 라인 케이블카 무료 탑승",
-      "desc": "12월 20일까지 매일 아침 8시 45분부터 11시까지 센토사 섬 안의 세 정거장(실로소 포인트, 임비아 룩아웃, 센서리스케이프)에서 표 없이 케이블카를 탈 수 있어요. 무료 탑승 줄은 오전 11시에 마감되니 일찍 가는 게 좋아요.",
-      "condition": "현지인·관광객 누구나 되고, 하버프론트에서 올라가는 마운트 페이버 라인은 무료가 아니에요.",
-      "start": "2026-11-21",
-      "end": "2026-12-20",
-      "added": "2026-11-27",
-      "url": "https://mountfaberleisure.com/attraction/singapore-cable-car/",
-      "source_url": "https://mustsharenews.com/sentosa-free-cable-car-rides/",
-      "cta": "안내 보기",
-      "citizen_only": false,
-      "en": {
-        "title": "Free morning rides on the Sentosa Line cable car",
-        "reward": "Free Sentosa Line cable car rides",
-        "desc": "Until 20 Dec, hop on the cable car without a ticket from 8.45am to 11am daily at the three Sentosa Line stations (Siloso Point, Imbiah Lookout, Sensoryscape). The queue for free rides closes at 11am, so go early.",
-        "condition": "Open to locals and tourists. The Mount Faber Line from HarbourFront is not free.",
-        "cta": "View details"
-      }
-    },
-    {
       "id": "sg-garden-rhapsody-xmas-2026",
       "cat": "sg",
       "region": "sg",
@@ -562,30 +538,6 @@
         "desc": "Tap join on the event page in the Kbank app and sign up for the new step counter to enter a draw for ₩1,000 (1,000 winners). Joining the 7-day challenge enters you for ₩5,000 (950 winners), and completing it for ₩300,000 (50 winners).",
         "condition": "You need a Kbank app account and must keep the step counter on until the draw.",
         "cta": "Read article"
-      }
-    },
-    {
-      "id": "sg-ikea-vinterland-2612",
-      "cat": "sg",
-      "region": "sg",
-      "type": "free",
-      "title": "IKEA 탐피네스 크리스마스 빈터랜드, 저녁 인공 눈 무료",
-      "reward": "인공 눈 쇼, 주말 크리스마스 영화, 아이 스티커 트레일 무료",
-      "desc": "12월 4~6일, 11~13일, 18~20일 주말마다 IKEA 탐피네스에서 크리스마스 마켓이 열려요. 4~6일과 11~13일엔 저녁 6시부터 8시 45분까지 1층 입구에서 30분마다 15분씩 인공 눈이 내려요.",
-      "condition": "구경과 눈 쇼는 누구나 무료고, 키즈 워크숍은 사전 등록, 뷔페와 마켓 먹거리는 유료예요.",
-      "start": "2026-12-04",
-      "end": "2026-12-20",
-      "added": "2026-12-03",
-      "url": "https://www.ikea.com/sg/en/campaigns/christmas/",
-      "source_url": "https://thesmartlocal.com/read/ikea-christmas-vinterland/amp/",
-      "cta": "행사 보기",
-      "citizen_only": false,
-      "en": {
-        "title": "IKEA Tampines Christmas Vinterland with free evening snowfall",
-        "reward": "Free snowfall shows, weekend Christmas movies and a kids' sticker trail",
-        "desc": "IKEA Tampines hosts a Christmas market on the weekends of 4–6, 11–13 and 18–20 Dec. On 4–6 and 11–13 Dec, snow falls at the Level 1 entrance from 6pm to 8:45pm in 15-minute sessions every half hour.",
-        "condition": "Browsing and the snowfall are free for everyone; kids' workshops need registration, and the buffet and market food are paid.",
-        "cta": "View event"
       }
     },
     {
@@ -962,6 +914,53 @@
         "desc": "Tap the entry button on the 11st event page to get one of five 11Pay point amounts at random, such as 50,000, 10,000 or 5,000. The page also shows your shopping year in review, like how many days you ordered and your busiest order day.",
         "condition": "Any 11st member who bought at least once from January to November this year can join, with no new purchase and no minimum spend.",
         "cta": "Read article"
+      }
+    },
+    {
+      "id": "sg-kf-spontaneous-escapes-2701",
+      "cat": "air",
+      "region": "sg",
+      "type": "cond",
+      "title": "크리스플라이어 1월 마일리지 특가, 싱가포르→서울 30% 적게",
+      "reward": "싱가포르항공 세이버 마일리지 항공권 30% 할인 (싱가포르→서울 이코노미 편도 17,850마일)",
+      "desc": "12월 31일까지 발권하면 1월 1~31일에 타는 싱가포르항공 마일리지 항공권을 평소보다 30% 적은 마일로 살 수 있어요. 싱가포르→서울 이코노미는 SQ600·606·608·612편이 대상이고, 스쿠트 일부 노선은 15% 할인이에요.",
+      "condition": "크리스플라이어 마일로 온라인에서만 예약할 수 있고 좌석이 한정돼 있으며, 변경·취소가 안 되고 서울행은 1월 9일, 16~17일, 23~25일이 빠져요.",
+      "start": "2026-12-15",
+      "end": "2026-12-31",
+      "added": "2026-12-21",
+      "url": "https://www.singaporeair.com/en_UK/sg/plan-travel/promotions/global/kf/kf-promo/kfescapes/",
+      "source_url": "https://milelion.com/2026/12/15/singapore-airlines-krisflyer-spontaneous-escapes-for-january-2027-announced/",
+      "cta": "프로모션 보기",
+      "citizen_only": false,
+      "en": {
+        "title": "KrisFlyer January Spontaneous Escapes: 30% fewer miles to Seoul",
+        "reward": "30% off Singapore Airlines Saver awards (Singapore to Seoul Economy from 17,850 miles one-way)",
+        "desc": "Ticket by 31 Dec and Singapore Airlines award flights taken from 1 to 31 Jan cost 30% fewer miles than usual. Singapore to Seoul Economy is included on SQ600, 606, 608 and 612, and selected Scoot flights are 15% off.",
+        "condition": "Online booking with KrisFlyer miles only and seats are limited; no changes or cancellations, and Seoul flights are blacked out on 9, 16–17 and 23–25 Jan.",
+        "cta": "View promotion"
+      }
+    },
+    {
+      "id": "seoul-love-yearend-event-2612",
+      "cat": "gov",
+      "region": "kr",
+      "type": "entry",
+      "title": "서울시 송년 이벤트 '서울을 선물하세요', 응모하고 커피 추첨",
+      "reward": "추첨으로 모바일 아메리카노 쿠폰, 보너스 추첨으로 2027년 서울사랑 달력",
+      "desc": "서울시가 서울사랑 누리집에서 송년 이벤트를 열고, 참여한 사람 중 추첨해 모바일 커피 쿠폰을 줘요. 송년 이벤트 1~3 중 하나 이상 참여하고 배송지를 등록하면 2027년 서울사랑 달력 추첨에도 들어가요.",
+      "condition": "서울 거주 조건 없이 누구나 1인 1회 참여할 수 있고, 달력은 배송지를 등록해야 하며 당첨자는 12월 29일에 개별로 알려줘요.",
+      "start": "2026-12-14",
+      "end": "2026-12-25",
+      "added": "2026-12-21",
+      "url": "https://mediahub.seoul.go.kr/missions/2000327",
+      "cta": "이벤트 보기",
+      "abroad": true,
+      "en": {
+        "title": "Seoul City year-end event 'Gift Seoul': enter for a free coffee",
+        "reward": "Draw for mobile Americano coupons, plus a bonus draw for a 2027 Seoul calendar",
+        "desc": "Seoul City is running a year-end event on its Seoul Love site and will draw winners for mobile coffee coupons. Join at least one of year-end events 1–3 and register a delivery address to also enter the draw for a 2027 Seoul Love calendar.",
+        "condition": "Open to anyone, with no Seoul residency needed, once per person; the calendar needs a delivery address, and winners are notified individually on 29 Dec.",
+        "cta": "View event"
       }
     }
   ],
