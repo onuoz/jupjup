@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-21T00:32:32+08:00",
+  "updated": "2026-12-22T00:34:15+08:00",
   "deals": [
     {
       "id": "sg-cdc-jan2026-expiry",
@@ -1904,6 +1904,42 @@
         ],
         "tip": "Take the lift in Esplanade Mall to Level 4 for the roof terrace. Outdoor shows may change with the weather.",
         "cta": "See free shows"
+      }
+    },
+    {
+      "id": "sg-yuu-rewards",
+      "region": "sg",
+      "citizen_only": false,
+      "group": "grocery",
+      "icon": "🛒",
+      "title": "yuu 앱 (Cold Storage·Giant·7-Eleven 포인트)",
+      "tagline": "마트·편의점·Guardian에서 계산할 때 바코드 찍고 적립",
+      "saving": "S$1당 1포인트, 200포인트면 S$1",
+      "cost": "무료",
+      "desc": "Cold Storage, CS Fresh, Giant, Guardian, 7-Eleven 같은 제휴 매장에서 계산 전에 앱 바코드를 보여주면 포인트가 쌓여요. 모은 포인트는 일부 매장에서 돈처럼 쓰거나 앱에서 리워드로 바꿔요.",
+      "how": [
+        "App Store에서 yuu SG 앱을 받아 무료로 가입해요",
+        "제휴 매장에서 계산할 때 앱의 yuu ID 바코드를 보여줘요",
+        "200포인트부터 Pay with Points로 결제에 쓰거나 앱 리워드로 바꿔요"
+      ],
+      "tip": "앱의 Earn Online 메뉴를 거쳐 Agoda·Trip.com에서 예약하면 S$1당 6포인트가 쌓이고, 앱 속 yuu Arcade 게임으로도 포인트를 받을 수 있어요.",
+      "url": "https://apps.apple.com/sg/app/yuu-sg/id1588543366",
+      "cta": "앱 받기",
+      "source_url": "https://yuu.sg/yuu-partners",
+      "added": "2026-12-22",
+      "en": {
+        "title": "yuu app (points at Cold Storage, Giant, 7-Eleven)",
+        "tagline": "Scan a barcode at supermarkets, 7-Eleven and Guardian to earn",
+        "saving": "1 point per S$1; 200 points = S$1",
+        "cost": "Free",
+        "desc": "Show the app barcode before paying at partners like Cold Storage, CS Fresh, Giant, Guardian and 7-Eleven to earn points. Spend them like cash at selected outlets or swap them for rewards in the app.",
+        "how": [
+          "Download the yuu SG app from the App Store and sign up for free",
+          "Show your yuu ID barcode at checkout in partner stores",
+          "From 200 points, use Pay with Points at checkout or redeem rewards in the app"
+        ],
+        "tip": "Booking Agoda or Trip.com through the app's Earn Online section earns 6 points per S$1, and the in-app yuu Arcade games also give out points.",
+        "cta": "Get the app"
       }
     }
   ]
