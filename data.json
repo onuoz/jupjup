@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-22T00:34:15+08:00",
+  "updated": "2026-12-23T00:33:41+08:00",
   "deals": [
     {
       "id": "sg-cdc-jan2026-expiry",
@@ -466,29 +466,6 @@
       }
     },
     {
-      "id": "sg-kallang-bts-zone-2612",
-      "cat": "sg",
-      "region": "sg",
-      "type": "free",
-      "title": "칼랑 BTS 팬존 무료 입장, 스티커 시트도 무료",
-      "reward": "BTS THE CITY ARIRANG 스티커 시트 1장, Feel Alive Zone 무료 입장",
-      "desc": "BTS 싱가포르 공연에 맞춰 12월 9일부터 22일까지 매일 낮 12시~저녁 8시에 스타디움 리버사이드 워크에서 무료 팬존이 열려요. The Kallang 앱에서 무료 회원(The Kallang Kaki)으로 가입하고 시간대를 고르면 스티커 시트를 받을 수 있어요.",
-      "condition": "스티커는 시간대 신청이 된 사람만 1인 1장 받고, 바우처는 방문 24시간 전에 앱 'My Rewards'에 들어와요.",
-      "start": "2026-12-09",
-      "end": "2026-12-22",
-      "added": "2026-12-01",
-      "url": "https://www.thekallang.com.sg/en/things-to-do/events/bts-world-tour--arirang--in-singapore.html",
-      "cta": "행사 안내 보기",
-      "citizen_only": false,
-      "en": {
-        "title": "Free BTS fan zone at the Kallang, plus a free sticker sheet",
-        "reward": "One BTS THE CITY ARIRANG sticker sheet and free entry to the Feel Alive Zone",
-        "desc": "Timed with BTS's Singapore concerts, a free fan zone opens at Stadium Riverside Walk from 9 to 22 Dec, 12pm to 8pm daily. Sign up as a free The Kallang Kaki member in The Kallang app and book a timeslot to get a sticker sheet.",
-        "condition": "One sheet per successful timeslot registrant; the voucher appears in the app's 'My Rewards' 24 hours before your slot.",
-        "cta": "View event info"
-      }
-    },
-    {
       "id": "sg-pt-fare-rise-1226",
       "cat": "sg",
       "region": "sg",
@@ -561,30 +538,6 @@
         "desc": "On the event page in the Yeogi Eottae app, pick a Mediterranean, North America or Southeast Asia (Singapore, Malaysia, Thailand) cruise and enter. You can enter once a day, and more entries raise your chances.",
         "condition": "No purchase needed, just enter in the Yeogi Eottae app; check the app for the number of winners and coupon terms.",
         "cta": "Read article"
-      }
-    },
-    {
-      "id": "sg-gbtb-bts-supertrees-2612",
-      "cat": "sg",
-      "region": "sg",
-      "type": "free",
-      "title": "가든스 바이 더 베이 BTS 슈퍼트리 라이트 쇼 무료",
-      "reward": "BTS 노래에 맞춘 15분 슈퍼트리 조명 쇼 무료 관람",
-      "desc": "12월 12일부터 22일까지 매일 밤 9시 35분에 슈퍼트리가 BTS 노래에 맞춰 15분 동안 빛나요. 12월 8일부터 22일까지는 밤 11시부터 새벽 1시까지 슈퍼트리가 빨간색으로 켜져요.",
-      "condition": "World of Plants 쪽(Secret Life of Trees, World of Palms 등)에서는 무료로 보고, 슈퍼트리 그로브 안에서 보려면 크리스마스 원더랜드 표가 필요해요.",
-      "start": "2026-12-12",
-      "end": "2026-12-22",
-      "added": "2026-12-07",
-      "url": "https://www.gardensbythebay.com.sg/en/whats-on/calendar-of-events/garden-rhapsody.html",
-      "source_url": "https://www.gardensbythebay.com.sg/en/about-us/media-room/2026.html",
-      "cta": "공연 시간 보기",
-      "citizen_only": false,
-      "en": {
-        "title": "Free BTS Supertrees light show at Gardens by the Bay",
-        "reward": "Free 15-minute Supertree light show set to BTS music",
-        "desc": "From 12 to 22 Dec, the Supertrees light up to BTS songs for 15 minutes every night at 9.35pm. From 8 to 22 Dec, the Supertrees also glow red from 11pm to 1am.",
-        "condition": "Watch for free from the World of Plants area (Secret Life of Trees, World of Palms and more); viewing inside the Supertree Grove needs a Christmas Wonderland ticket.",
-        "cta": "See showtimes"
       }
     },
     {
@@ -961,6 +914,52 @@
         "desc": "Seoul City is running a year-end event on its Seoul Love site and will draw winners for mobile coffee coupons. Join at least one of year-end events 1–3 and register a delivery address to also enter the draw for a 2027 Seoul Love calendar.",
         "condition": "Open to anyone, with no Seoul residency needed, once per person; the calendar needs a delivery address, and winners are notified individually on 29 Dec.",
         "cta": "View event"
+      }
+    },
+    {
+      "id": "sg-scape-wild-buddy-2612",
+      "cat": "sg",
+      "region": "sg",
+      "type": "free",
+      "title": "*SCAPE 와일드카드 새로 가입하면 인형 블라인드박스 무료",
+      "reward": "와일드 버디(Wild Buddy) 인형 블라인드박스 1개",
+      "desc": "오차드의 청년 공간 *SCAPE가 무료 멤버십 '와일드카드'에 새로 가입한 사람에게 인형 블라인드박스를 하나씩 줘요. 와일드카드 앱의 QR 코드를 2층 SuiTok 앞 자판기에 보여주면 받을 수 있어요.",
+      "condition": "만 13세 이상이면 국적과 관계없이 무료로 가입할 수 있지만 가입할 때 Singpass 인증이 필요하고, 새로 가입한 사람 1인 1개이며 재고가 떨어지면 끝나요.",
+      "end": "2027-03-31",
+      "added": "2026-12-23",
+      "url": "https://www.scape.sg/whats-on/deals/free-things-just-take/",
+      "source_url": "https://www.scape.sg/get-involved/become-a-member/",
+      "cta": "이벤트 보기",
+      "citizen_only": false,
+      "en": {
+        "title": "*SCAPE: free plushie blind box when you join Wildcard",
+        "reward": "One Wild Buddy plushie blind box",
+        "desc": "*SCAPE, the youth space in Orchard, gives a plushie blind box to everyone who newly signs up for its free Wildcard membership. Show the QR code in the Wildcard app at the Level 2 vending machine in front of SuiTok to collect it.",
+        "condition": "Free to join for anyone aged 13 and up regardless of nationality, but sign-up needs Singpass verification; one per new member, while stocks last.",
+        "cta": "View deal"
+      }
+    },
+    {
+      "id": "tossbank-applepay-first-2612",
+      "cat": "toss",
+      "region": "kr",
+      "type": "cond",
+      "title": "토스뱅크 체크카드 애플페이 첫 결제, 최대 3천 원 돌려받기",
+      "reward": "캐시백 1,500원 (기간 중 카드를 새로 만들면 3,000원)",
+      "desc": "애플페이에 등록한 토스뱅크 체크카드로 1만 원 이상 첫 결제를 하면 바로 캐시백을 줘요. 국내외 온·오프라인 결제 모두 되고, 해외 결제는 원화로 바꾼 금액이 1만 원 이상이면 돼요.",
+      "condition": "1인 1회이고 프로모션 시작(12월 18일) 전에 토스뱅크 카드로 애플페이를 쓴 적이 있으면 빠지며, 모임카드·개인사업자 카드는 제외되고 예산이 떨어지면 일찍 끝날 수 있어요.",
+      "start": "2026-12-18",
+      "end": "2027-01-07",
+      "added": "2026-12-23",
+      "url": "https://economist.co.kr/article/view/ecn202612180038",
+      "cta": "기사 보기",
+      "abroad": true,
+      "en": {
+        "title": "Toss Bank debit card on Apple Pay: up to ₩3,000 back on your first payment",
+        "reward": "₩1,500 cashback (₩3,000 if you get a new card during the promotion)",
+        "desc": "Make your first payment of ₩10,000 or more with a Toss Bank debit card added to Apple Pay and get cashback right away. Domestic and overseas, online and in-store payments all count, and overseas payments qualify if they convert to ₩10,000 or more.",
+        "condition": "Once per person; you're excluded if you used Apple Pay with a Toss Bank card before the promotion began on 18 Dec, group and sole-proprietor cards don't count, and it may end early once the budget runs out.",
+        "cta": "Read article"
       }
     }
   ],
