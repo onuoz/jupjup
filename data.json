@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-23T00:33:41+08:00",
+  "updated": "2026-12-24T00:27:38+08:00",
   "deals": [
     {
       "id": "sg-cdc-jan2026-expiry",
@@ -940,26 +940,26 @@
       }
     },
     {
-      "id": "tossbank-applepay-first-2612",
-      "cat": "toss",
-      "region": "kr",
-      "type": "cond",
-      "title": "토스뱅크 체크카드 애플페이 첫 결제, 최대 3천 원 돌려받기",
-      "reward": "캐시백 1,500원 (기간 중 카드를 새로 만들면 3,000원)",
-      "desc": "애플페이에 등록한 토스뱅크 체크카드로 1만 원 이상 첫 결제를 하면 바로 캐시백을 줘요. 국내외 온·오프라인 결제 모두 되고, 해외 결제는 원화로 바꾼 금액이 1만 원 이상이면 돼요.",
-      "condition": "1인 1회이고 프로모션 시작(12월 18일) 전에 토스뱅크 카드로 애플페이를 쓴 적이 있으면 빠지며, 모임카드·개인사업자 카드는 제외되고 예산이 떨어지면 일찍 끝날 수 있어요.",
-      "start": "2026-12-18",
-      "end": "2027-01-07",
-      "added": "2026-12-23",
-      "url": "https://economist.co.kr/article/view/ecn202612180038",
-      "cta": "기사 보기",
-      "abroad": true,
+      "id": "sg-rafflesplace-kaleidoscope-2612",
+      "cat": "sg",
+      "region": "sg",
+      "type": "free",
+      "title": "래플스 플레이스 크리스마스 조명 3종, 밤마다 무료",
+      "reward": "크리스마스 트리·스노글로브·빛 터널 무료 관람, 노래 골라 켜는 라이트 쇼",
+      "desc": "래플스 플레이스 MRT역 바로 위 공원에 만화경 크리스마스 트리, 스노글로브, 빛 터널이 설치돼 매일 저녁 7시부터 자정까지 불을 밝혀요. 설치물의 QR을 찍고 캐럴 3곡 중 하나를 고르면 노래에 맞춘 라이트 쇼가 펼쳐져요.",
+      "condition": "누구나 예약 없이 무료로 볼 수 있고, 주변 식당·상점의 연말 할인은 따로 돈을 내야 해요.",
+      "end": "2027-01-03",
+      "added": "2026-12-24",
+      "url": "https://rafflesplace.sg/happenings/experience-a-world-of-wonder-at-raffles-place/",
+      "source_url": "https://www.misslobang.com/article/raffles-place-christmas-kaleidoscope-free-light-installations-2026",
+      "cta": "행사 보기",
+      "citizen_only": false,
       "en": {
-        "title": "Toss Bank debit card on Apple Pay: up to ₩3,000 back on your first payment",
-        "reward": "₩1,500 cashback (₩3,000 if you get a new card during the promotion)",
-        "desc": "Make your first payment of ₩10,000 or more with a Toss Bank debit card added to Apple Pay and get cashback right away. Domestic and overseas, online and in-store payments all count, and overseas payments qualify if they convert to ₩10,000 or more.",
-        "condition": "Once per person; you're excluded if you used Apple Pay with a Toss Bank card before the promotion began on 18 Dec, group and sole-proprietor cards don't count, and it may end early once the budget runs out.",
-        "cta": "Read article"
+        "title": "Raffles Place's three Christmas light installations, free every night",
+        "reward": "Free Christmas tree, snow globe and tunnel of lights, plus a light show set to the song you pick",
+        "desc": "Raffles Place Park, right above Raffles Place MRT, has a kaleidoscope Christmas tree, a snow globe and a tunnel of lights, lit daily from 7pm to midnight. Scan the QR code at an installation and pick one of three carols to start a light show set to it.",
+        "condition": "Free for everyone with no booking needed; the year-end food and shopping deals nearby are paid.",
+        "cta": "View event"
       }
     }
   ],
