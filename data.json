@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-24T00:27:38+08:00",
+  "updated": "2026-12-25T00:32:15+08:00",
   "deals": [
     {
       "id": "sg-cdc-jan2026-expiry",
@@ -588,30 +588,6 @@
       }
     },
     {
-      "id": "sg-ap-cash-2612",
-      "cat": "sg",
-      "region": "sg",
-      "type": "free",
-      "title": "싱가포르 국민 AP 현금 S$100~250, 12월 8일부터 지급",
-      "reward": "1인 S$100~250 현금 (신청 없이 자동 지급)",
-      "desc": "2027년 기준 21세 이상이고 싱가포르에 사는 국민에게 Assurance Package 마지막 현금이 나와요. PayNow-NRIC 연결자는 12월 8일, 은행 계좌를 등록한 사람은 12월 17일, 나머지는 12월 24일까지 GovCash로 받아요.",
-      "condition": "싱가포르 국민만 받을 수 있고, 금액은 소득(AI)과 보유 주택 수에 따라 달라서 Singpass로 govbenefits에 로그인해 확인해요.",
-      "start": "2026-12-08",
-      "end": "2026-12-24",
-      "added": "2026-12-08",
-      "url": "https://www.govbenefits.gov.sg/government-benefits-schemes/assurance-package/",
-      "source_url": "https://www.mof.gov.sg/news-resources/newsroom/about-3-million-adult-singaporeans-to-receive---100-to--250-of-assurance-package-cash-in-december-2026/",
-      "cta": "govbenefits 보기",
-      "citizen_only": true,
-      "en": {
-        "title": "AP Cash of S$100–250 for Singaporeans, paid from 8 Dec",
-        "reward": "S$100–250 cash per person, paid automatically",
-        "desc": "Singapore citizens living in Singapore and aged 21+ in 2027 get the final Assurance Package cash payout. It arrives on 8 Dec via PayNow-NRIC, by 17 Dec for those who gave bank details, and by 24 Dec via GovCash for everyone else.",
-        "condition": "Citizens only; the amount depends on assessable income and property ownership, so log in to govbenefits with Singpass to check yours.",
-        "cta": "View on govbenefits"
-      }
-    },
-    {
       "id": "sg-esplanade-come-together-2612",
       "cat": "sg",
       "region": "sg",
@@ -800,30 +776,6 @@
       }
     },
     {
-      "id": "musinsa-beauty-switch-2612",
-      "cat": "shop",
-      "region": "kr",
-      "type": "free",
-      "title": "무신사 뷰티 '갈아타영', 올리브영 등급 인증하고 5천 원",
-      "reward": "무신사머니 5,000원 교환권(선착순), 뷰티 할인 쿠폰팩 최대 5만 1천 원",
-      "desc": "무신사 앱 이벤트 페이지에서 올리브영 회원 등급을 인증하면 등급과 상관없이 쿠폰팩을 줘요. 무신사머니 교환권은 2027년 1월 31일까지 등록해서 써야 해요.",
-      "condition": "무신사 회원이 앱에서만 참여할 수 있고, 무신사머니는 선착순이라 이미 끝났을 수 있으며 쿠폰팩은 뷰티 상품을 살 때 쓰는 할인 쿠폰이에요.",
-      "start": "2026-12-14",
-      "end": "2026-12-24",
-      "added": "2026-12-17",
-      "url": "https://www.musinsa.com/content/1572526002978298007",
-      "source_url": "https://zdnet.co.kr/view/?no=20261214203438",
-      "cta": "이벤트 보기",
-      "abroad": true,
-      "en": {
-        "title": "Musinsa Beauty switch promo: verify your Olive Young tier for ₩5,000",
-        "reward": "₩5,000 Musinsa Money voucher (first come, first served) and beauty coupons worth up to ₩51,000",
-        "desc": "Verify your Olive Young membership tier on the event page in the Musinsa app and get a coupon pack, whatever your tier. The Musinsa Money voucher must be registered and used by 31 Jan 2027.",
-        "condition": "Musinsa members only, in the app; the Musinsa Money is first come, first served and may already be gone, and the coupons are discounts on beauty purchases.",
-        "cta": "View promotion"
-      }
-    },
-    {
       "id": "epic-holiday-free-games-2612",
       "cat": "etc",
       "region": "global",
@@ -960,6 +912,52 @@
         "desc": "Raffles Place Park, right above Raffles Place MRT, has a kaleidoscope Christmas tree, a snow globe and a tunnel of lights, lit daily from 7pm to midnight. Scan the QR code at an installation and pick one of three carols to start a light show set to it.",
         "condition": "Free for everyone with no booking needed; the year-end food and shopping deals nearby are paid.",
         "cta": "View event"
+      }
+    },
+    {
+      "id": "sg-saw2027-sam-free-2612",
+      "cat": "sg",
+      "region": "sg",
+      "type": "free",
+      "title": "싱가포르 아트위크 기간 SAM 미술관 무료 입장",
+      "reward": "싱가포르 미술관(SAM) 전시와 대부분의 프로그램 무료",
+      "desc": "1월 21~31일 싱가포르 아트위크 동안 탄종파가 디스트리파크의 싱가포르 미술관(SAM)이 누구에게나 무료로 열리고, 전시와 작가 토크·가이드 투어·영화 상영 대부분이 무료예요. 오전 10시~저녁 7시에 열고 22·23·29·30일은 밤 9시까지 해요.",
+      "condition": "누구나 무료지만 일부 투어·공연은 사전 등록이 필요하고, 1월 22~24일 POST-POST 공연(S$10~25)과 일부 워크숍은 유료예요.",
+      "start": "2027-01-21",
+      "end": "2027-01-31",
+      "added": "2026-12-25",
+      "url": "https://singaporeartmuseum.sg/Art-Events/Events/SAW-at-SAM",
+      "source_url": "https://littlebigreddot.com/singapore-art-week-2027-singapore-art-museum-free-entry-post-post/",
+      "cta": "행사 보기",
+      "citizen_only": false,
+      "en": {
+        "title": "Free entry to SAM during Singapore Art Week",
+        "reward": "Free admission to Singapore Art Museum exhibitions and most programmes",
+        "desc": "From 21 to 31 Jan, during Singapore Art Week, Singapore Art Museum at Tanjong Pagar Distripark is free for everyone, including most exhibitions, artist talks, guided tours and film screenings. It opens 10am–7pm, and until 9pm on 22, 23, 29 and 30 Jan.",
+        "condition": "Free for all, but some tours and performances need registration, and the POST-POST programme on 22–24 Jan (S$10–25) and some workshops are paid.",
+        "cta": "View event"
+      }
+    },
+    {
+      "id": "cjone-recap-stopwatch-2612",
+      "cat": "shop",
+      "region": "kr",
+      "type": "free",
+      "title": "CJ ONE 연말결산, 스톱워치 2.026초에 멈추면 2,026P",
+      "reward": "CJ ONE 포인트 2,026P (정확히 2.026초에 멈추면 바로 지급)",
+      "desc": "CJ ONE 앱의 'ONE말결산'에서 올해 첫 구매, 쌓고 쓴 포인트, 자주 산 브랜드 같은 내 기록을 볼 수 있어요. 기록을 확인한 뒤 스톱워치 게임 '2.026초 챌린지'에서 정확히 2.026초에 멈추면 2,026P를 바로 줘요.",
+      "condition": "CJ ONE 회원이면 돈 들이지 않고 할 수 있지만 시간을 정확히 맞혀야 포인트를 받고, 스톱워치 게임은 12월 30일까지예요.",
+      "end": "2026-12-30",
+      "added": "2026-12-25",
+      "url": "https://cjnews.cj.net/cj-one-%eb%a0%88%ec%bd%94%eb%93%9c%ed%8c%90%ec%97%90-%eb%8b%b4%ec%9d%80-%eb%82%98%ec%9d%98-2026%eb%85%84one%eb%a7%90%ea%b2%b0%ec%82%b0-%ec%a7%84%ed%96%89/",
+      "cta": "안내 보기",
+      "abroad": true,
+      "en": {
+        "title": "CJ ONE year in review: stop the stopwatch at 2.026s for 2,026 points",
+        "reward": "2,026 CJ ONE points, paid instantly if you stop at exactly 2.026 seconds",
+        "desc": "The 'ONE Year-End Recap' in the CJ ONE app shows your year, such as your first purchase, points earned and spent, and top brands. After checking it, play the '2.026-second challenge' stopwatch game and stop it at exactly 2.026 seconds to get 2,026 points right away.",
+        "condition": "Free for CJ ONE members, but you only get points if you hit the exact time, and the stopwatch game ends on 30 Dec.",
+        "cta": "Read notice"
       }
     }
   ],
