@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-25T00:32:15+08:00",
+  "updated": "2026-12-26T01:01:05+08:00",
   "deals": [
     {
       "id": "sg-cdc-jan2026-expiry",
@@ -733,10 +733,10 @@
       "cat": "sg",
       "region": "sg",
       "type": "free",
-      "title": "국립박물관 BTS 무료 행사, 16일부터 외벽 조명·18일 랜덤플레이댄스",
-      "reward": "외벽 라이트업·랜덤플레이댄스·댄스 미러 무료",
-      "desc": "싱가포르 국립박물관 외벽이 12월 16일부터 23일까지 매일 저녁 7시 30분~자정에 BTS THE CITY ARIRANG 조명으로 바뀌어요. 18일(금) 저녁 7시 30분~9시 30분에는 앞 잔디밭에서 K팝 랜덤플레이댄스가 열리고, 1층 댄스 미러는 12월 31일까지 매일 오전 10시~저녁 7시에 해볼 수 있어요.",
-      "condition": "세 가지 모두 무료이고 예약 없이 바로 가면 돼요.",
+      "title": "국립박물관 BTS 댄스 미러, 12월 31일까지 무료 체험",
+      "reward": "1층 BTS 댄스 미러 무료 체험",
+      "desc": "싱가포르 국립박물관 1층의 BTS THE CITY ARIRANG 댄스 미러는 12월 31일까지 매일 오전 10시~저녁 7시에 무료로 해볼 수 있어요. 외벽 조명(23일까지)과 랜덤플레이댄스(18일)는 이미 끝났어요.",
+      "condition": "무료이고 예약 없이 바로 가면 돼요.",
       "start": "2026-12-01",
       "end": "2026-12-31",
       "added": "2026-12-16",
@@ -744,10 +744,10 @@
       "cta": "행사 안내 보기",
       "citizen_only": false,
       "en": {
-        "title": "Free BTS events at the National Museum: façade lights from 16 Dec, random play dance on 18 Dec",
-        "reward": "Free façade light-up, random play dance and Dance Mirror",
-        "desc": "The National Museum of Singapore's façade lights up for BTS THE CITY ARIRANG from 16 to 23 Dec, 7.30pm to midnight. A K-pop random play dance takes over the Front Lawn on Fri 18 Dec, 7.30pm to 9.30pm, and the Level 1 Dance Mirror is open 10am to 7pm daily until 31 Dec.",
-        "condition": "All three are free with no registration required.",
+        "title": "BTS Dance Mirror at the National Museum, free until 31 Dec",
+        "reward": "Free BTS Dance Mirror on Level 1",
+        "desc": "The BTS THE CITY ARIRANG Dance Mirror on Level 1 of the National Museum of Singapore is free to try daily from 10am to 7pm until 31 Dec. The façade light-up (to 23 Dec) and the random play dance (18 Dec) have already ended.",
+        "condition": "Free, with no registration required.",
         "cta": "View event details"
       }
     },
@@ -846,29 +846,6 @@
       }
     },
     {
-      "id": "seoul-love-yearend-event-2612",
-      "cat": "gov",
-      "region": "kr",
-      "type": "entry",
-      "title": "서울시 송년 이벤트 '서울을 선물하세요', 응모하고 커피 추첨",
-      "reward": "추첨으로 모바일 아메리카노 쿠폰, 보너스 추첨으로 2027년 서울사랑 달력",
-      "desc": "서울시가 서울사랑 누리집에서 송년 이벤트를 열고, 참여한 사람 중 추첨해 모바일 커피 쿠폰을 줘요. 송년 이벤트 1~3 중 하나 이상 참여하고 배송지를 등록하면 2027년 서울사랑 달력 추첨에도 들어가요.",
-      "condition": "서울 거주 조건 없이 누구나 1인 1회 참여할 수 있고, 달력은 배송지를 등록해야 하며 당첨자는 12월 29일에 개별로 알려줘요.",
-      "start": "2026-12-14",
-      "end": "2026-12-25",
-      "added": "2026-12-21",
-      "url": "https://mediahub.seoul.go.kr/missions/2000327",
-      "cta": "이벤트 보기",
-      "abroad": true,
-      "en": {
-        "title": "Seoul City year-end event 'Gift Seoul': enter for a free coffee",
-        "reward": "Draw for mobile Americano coupons, plus a bonus draw for a 2027 Seoul calendar",
-        "desc": "Seoul City is running a year-end event on its Seoul Love site and will draw winners for mobile coffee coupons. Join at least one of year-end events 1–3 and register a delivery address to also enter the draw for a 2027 Seoul Love calendar.",
-        "condition": "Open to anyone, with no Seoul residency needed, once per person; the calendar needs a delivery address, and winners are notified individually on 29 Dec.",
-        "cta": "View event"
-      }
-    },
-    {
       "id": "sg-scape-wild-buddy-2612",
       "cat": "sg",
       "region": "sg",
@@ -958,6 +935,29 @@
         "desc": "The 'ONE Year-End Recap' in the CJ ONE app shows your year, such as your first purchase, points earned and spent, and top brands. After checking it, play the '2.026-second challenge' stopwatch game and stop it at exactly 2.026 seconds to get 2,026 points right away.",
         "condition": "Free for CJ ONE members, but you only get points if you hit the exact time, and the stopwatch game ends on 30 Dec.",
         "cta": "Read notice"
+      }
+    },
+    {
+      "id": "kal-lisbon-draw-2612",
+      "cat": "air",
+      "region": "kr",
+      "type": "entry",
+      "title": "대한항공 리스본 이벤트, 해보고 싶은 것 고르면 기프트카드 추첨",
+      "reward": "추첨으로 대한항공 기프트카드 5만 원권 (100명)",
+      "desc": "대한항공과 포르투갈관광청 공동 프로모션 페이지에서 리스본에서 해보고 싶은 것(조명 산책, 크리스마스 마켓, 파두 공연, 크리스마스 디저트) 하나를 골라 응모해요. 항공권을 사지 않아도 대한항공 회원이면 누구나 응모할 수 있어요.",
+      "condition": "스카이패스 회원 가입과 개인정보 수집 동의가 필요하고 ID당 한 번만 응모할 수 있으며, 당첨자는 2027년 1월 14일에 발표해요.",
+      "start": "2026-11-25",
+      "end": "2026-12-31",
+      "added": "2026-12-26",
+      "url": "https://www.koreanair.com/contents/promotion/list/2026/lisbon1y3",
+      "cta": "응모하러 가기",
+      "abroad": true,
+      "en": {
+        "title": "Korean Air Lisbon event: pick what you'd do there for a gift card draw",
+        "reward": "Draw for a ₩50,000 Korean Air gift card (100 winners)",
+        "desc": "On the Korean Air × Visit Portugal promotion page, pick one thing you'd like to do in Lisbon (light walk, Christmas market, fado show or Christmas dessert) and enter. Any Korean Air member can enter without buying a ticket.",
+        "condition": "You need a SKYPASS account and must agree to data collection; one entry per ID, and winners are announced on 14 Jan 2027.",
+        "cta": "Enter now"
       }
     }
   ],
