@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-27T00:35:25+08:00",
+  "updated": "2026-12-28T00:27:07+08:00",
   "deals": [
     {
       "id": "sg-cdc-jan2026-expiry",
@@ -165,29 +165,6 @@
         "desc": "Christmas lights and a giant Merli photo spot line Orchard Road until 3 Jan. The projection show at Hilton Singapore Orchard runs 7–10pm nightly, and there's a street party on Christmas Eve.",
         "condition": "Lights and shows are free for everyone. Kiztopia carnival cards are paid.",
         "cta": "See highlights"
-      }
-    },
-    {
-      "id": "sg-vivocity-mario-holiday-2611",
-      "cat": "sg",
-      "region": "sg",
-      "type": "free",
-      "title": "비보시티 슈퍼마리오 크리스마스, 눈 쇼·스탬프 무료",
-      "reward": "눈 내리기 쇼, 캐릭터 기프트 태그 스탬프, 12/5·6·19·20 마리오카트 대회 무료 참가",
-      "desc": "비보시티에 10m 마리오 풍선과 테마 구역 6곳이 생겼고, 화~일 저녁 7시 30분·8시 30분에 눈 내리기 쇼를 해요. 몰 곳곳의 스탬프 기계에서 마리오 캐릭터 4종을 찍어 기프트 태그를 무료로 만들 수 있어요.",
-      "condition": "구경과 스탬프는 누구나 무료고, 12월 마리오·루이지 만남은 당일 S$100 이상 영수증이 있어야 해요.",
-      "start": "2026-11-13",
-      "end": "2026-12-27",
-      "added": "2026-11-24",
-      "url": "https://www.nintendo.com/sg/news/article/7aUtuHJmGqJsd5K3ELmGQZ",
-      "cta": "이벤트 보기",
-      "citizen_only": false,
-      "en": {
-        "title": "VivoCity Super Mario Christmas: free snow shows and stamps",
-        "reward": "Snowfall shows, character gift-tag stamping, free Mario Kart challenge on 5, 6, 19, 20 Dec",
-        "desc": "VivoCity has a 10m Mario inflatable and six festive zones, with snowfall shows Tue–Sun at 7.30pm and 8.30pm. Stamp four Mario character designs at embossing stations around the mall to make a free gift tag.",
-        "condition": "Viewing and stamping are free for everyone. The December Mario & Luigi meet-and-greet needs a same-day receipt of S$100 or more.",
-        "cta": "View event"
       }
     },
     {
@@ -556,30 +533,6 @@
         "desc": "Until 31 Dec, Esplanade hosts free shows almost every evening at the Concourse and the waterfront DBS Foundation Outdoor Theatre. Line-ups and times change daily, so check the official page for that day's schedule.",
         "condition": "Open to everyone with no tickets issued for free shows; outdoor shows may change with the weather.",
         "cta": "View schedule"
-      }
-    },
-    {
-      "id": "hana1q-yearend-gift-draw-2612",
-      "cat": "etc",
-      "region": "kr",
-      "type": "free",
-      "title": "하나원큐 놀이터 연말 선물 뽑기, 매주 100% 당첨",
-      "reward": "투썸 떠먹는 스초생, 2027 재정 운세 쿠폰, 랜덤 캐시 중 하나",
-      "desc": "하나원큐 이벤트 페이지에서 [연말 선물 뽑기]를 누르면 선물 하나가 바로 당첨돼요. 일주일에 한 번씩 뽑을 수 있고, 2주차는 12월 20일(일)까지, 마지막 3주차는 21~27일이에요.",
-      "condition": "만 14세 이상이면서 하나원큐 이용 등록과 돈통이 있고 놀이터를 구독한 손님만 참여할 수 있어요.",
-      "start": "2026-12-07",
-      "end": "2026-12-27",
-      "added": "2026-12-13",
-      "url": "https://www.kebhana.com/cont/news/news02/1529884_115431.jsp",
-      "source_url": "https://m.kebhana.com/cont/event/new/event01/1529591_152465.jsp",
-      "cta": "이벤트 보기",
-      "abroad": true,
-      "en": {
-        "title": "Hana 1Q Playground year-end gift draw: a guaranteed prize every week",
-        "reward": "One of: Twosome Place strawberry choco cake cup, a 2027 money-fortune coupon, or random cash",
-        "desc": "Tap [Year-end gift draw] on the Hana 1Q event page and you instantly win one gift. You can draw once a week: week 2 ends on Sun 20 Dec, and the final week runs 21 to 27 Dec.",
-        "condition": "For Hana 1Q customers aged 14+ who have completed app registration, hold a Dontong account and subscribe to Playground.",
-        "cta": "View event"
       }
     },
     {
@@ -952,6 +905,62 @@
         "desc": "On the event page in Daishin's Creon or Cybos app, agree to join and submit correct answers to all three New Year quiz questions to be entered automatically. Most prizes are snacks and cup noodles, so there are lots of winners.",
         "condition": "Only for Daishin Securities account holders, once per account; winners are announced on 12 Feb 2027.",
         "cta": "Read article"
+      }
+    },
+    {
+      "id": "kal-fuel-surcharge-2701",
+      "cat": "air",
+      "region": "kr",
+      "type": "info",
+      "title": "1월 1일 발권분부터 국제선 유류할증료 크게 내려요",
+      "desc": "대한항공 한국 출발 국제선 유류할증료가 2027년 1월 1일 발권분부터 모든 노선에서 내려요. 탑승일이 아니라 발권일 기준이라, 급하지 않은 항공권은 1월 1일 이후에 사는 게 유리해요.",
+      "points": [
+        "인천-싱가포르·방콕·괌 편도 169,600원 → 102,500원 (왕복 134,200원 차이)",
+        "인천-도쿄·오사카 편도 69,500원 → 46,600원, 후쿠오카 50,800원 → 34,600원",
+        "인천-런던·파리·LA 편도 336,400원 → 232,900원",
+        "이미 산 항공권은 할증료가 내려도 차액을 돌려주지 않아요",
+        "싱가포르 등 해외 출발 항공권은 금액이 따로 정해져요"
+      ],
+      "end": "2027-01-01",
+      "added": "2026-12-28",
+      "url": "https://www.koreanair.com/contents/footer/customer-support/notice/2027/2701-infuel",
+      "cta": "공지 보기",
+      "abroad": true,
+      "en": {
+        "title": "International fuel surcharges drop sharply for tickets issued from 1 Jan",
+        "desc": "Korean Air's fuel surcharges on international flights departing Korea fall on every route for tickets issued from 1 Jan 2027. The ticketing date counts, not the flight date, so if your trip isn't urgent it pays to buy on or after 1 Jan.",
+        "points": [
+          "Incheon–Singapore/Bangkok/Guam one way: ₩169,600 → ₩102,500 (₩134,200 less for a round trip)",
+          "Incheon–Tokyo/Osaka one way: ₩69,500 → ₩46,600; Fukuoka: ₩50,800 → ₩34,600",
+          "Incheon–London/Paris/LA one way: ₩336,400 → ₩232,900",
+          "Tickets you've already bought don't get a refund of the difference",
+          "Tickets departing from Singapore or elsewhere abroad have separate surcharge amounts"
+        ],
+        "cta": "Read notice"
+      }
+    },
+    {
+      "id": "sg-light-to-night-2027-2612",
+      "cat": "sg",
+      "region": "sg",
+      "type": "free",
+      "title": "Light to Night 2027, 시빅 디스트릭트 빛 축제 무료",
+      "reward": "내셔널 갤러리 주변 야외 조명·설치 작품 무료 관람",
+      "desc": "1월 15~31일 내셔널 갤러리 싱가포르와 시빅 디스트릭트 곳곳에서 팝아트를 주제로 한 빛 축제 'Pop. Power. Play.'가 열려요. 콜먼 스트리트 아트 커넥터의 바닥 조명 작품은 이 기간 매일 오전 10시부터 자정까지 걸으며 즐길 수 있어요.",
+      "condition": "야외 작품은 국적과 관계없이 누구나 무료로 볼 수 있지만, 일부 토크·공연은 유료 예매가 필요해요.",
+      "start": "2027-01-15",
+      "end": "2027-01-31",
+      "added": "2026-12-28",
+      "url": "https://www.nationalgallery.sg/sg/en/festivals/light-to-night-2027.html",
+      "source_url": "https://www.nationalgallery.sg/sg/en/festivals/light-to-night-singapore-2027/programmes/pop-beat-pop.html",
+      "cta": "축제 보기",
+      "citizen_only": false,
+      "en": {
+        "title": "Light to Night 2027: free light festival in the Civic District",
+        "reward": "Free outdoor light art and installations around National Gallery Singapore",
+        "desc": "From 15 to 31 Jan, National Gallery Singapore and venues across the Civic District host 'Pop. Power. Play.', a light festival themed on Pop art. The walk-through floor light installation along the Coleman Street Art Connector is on daily from 10am to midnight during the festival.",
+        "condition": "Outdoor works are free for everyone regardless of nationality, but some talks and performances need paid tickets.",
+        "cta": "View festival"
       }
     }
   ],
