@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-28T00:27:07+08:00",
+  "updated": "2026-12-29T00:21:42+08:00",
   "deals": [
     {
       "id": "sg-cdc-jan2026-expiry",
@@ -1940,6 +1940,42 @@
         ],
         "tip": "Booking Agoda or Trip.com through the app's Earn Online section earns 6 points per S$1, and the in-app yuu Arcade games also give out points.",
         "cta": "Get the app"
+      }
+    },
+    {
+      "id": "sg-mandai-wildpass",
+      "region": "sg",
+      "citizen_only": false,
+      "group": "life",
+      "icon": "🦁",
+      "title": "Mandai WildPass (동물원·버드 파라다이스 현지인 요금)",
+      "tagline": "EP·DP 소지자도 무료로 가입하고 만다이 공원을 현지인 요금으로",
+      "saving": "입장권 현지인 전용 요금, 공원 안 식음료·기념품 10% 할인",
+      "cost": "무료 (Singpass 필요)",
+      "desc": "싱가포르 동물원, 버드 파라다이스, 리버 원더스 같은 만다이 야생동물 공원의 무료 회원제예요. 입장권을 온라인으로 살 때 현지인 전용 요금이 적용되고, 공원 안 일부 식당·기념품점·체험 프로그램에서 10% 할인을 받아요.",
+      "how": [
+        "15세 이상 국민·영주권자와 EP·워크퍼밋·DP 소지자가 공식 페이지에서 Singpass로 한 번 등록해요 (디지털 카드는 보통 당일 이메일로 와요)",
+        "Mandai 앱을 받아 디지털 카드를 열어 둬요",
+        "입장권은 등록한 이메일로 온라인 구매하고, 매장에서는 계산할 때 디지털 카드를 보여줘요"
+      ],
+      "tip": "생일이 있는 달에는 동물원·버드 파라다이스·리버 원더스·레인포레스트 와일드 어드벤처 중 한 곳에 한 번 무료로 들어가요. 현장 매표소에서만 되고, 같이 가는 성인 1명은 현지인 정상 요금을 내야 해요.",
+      "url": "https://mandai.com/en/wildpass.html",
+      "cta": "WildPass 가입하기",
+      "source_url": "https://www.mandai.com/en/river-wonders/memberships/wildpass.html",
+      "added": "2026-12-29",
+      "en": {
+        "title": "Mandai WildPass (local rates at the Zoo and Bird Paradise)",
+        "tagline": "Free to join for EP and DP holders too, for local rates at Mandai parks",
+        "saving": "Local-exclusive ticket prices, 10% off F&B and retail in the parks",
+        "cost": "Free (Singpass needed)",
+        "desc": "A free membership for Mandai's wildlife parks such as Singapore Zoo, Bird Paradise and River Wonders. You get local-exclusive prices on admission tickets bought online, plus 10% off at selected restaurants, shops and wildlife experiences in the parks.",
+        "how": [
+          "Citizens, PRs and EP, Work Permit or DP holders aged 15+ register once with Singpass on the official page (the digital card usually arrives by email the same day)",
+          "Download the Mandai app and keep your digital card handy",
+          "Buy tickets online with your registered email, and show the digital card when paying at outlets"
+        ],
+        "tip": "In your birthday month you get one free entry to Singapore Zoo, Bird Paradise, River Wonders or Rainforest Wild Adventure. It's for on-site ticket purchases only, and one accompanying adult must pay the full standard local rate.",
+        "cta": "Join WildPass"
       }
     }
   ]
