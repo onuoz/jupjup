@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-29T00:21:42+08:00",
+  "updated": "2026-12-30T00:23:16+08:00",
   "deals": [
     {
       "id": "sg-cdc-jan2026-expiry",
@@ -8,7 +8,7 @@
       "type": "free",
       "title": "CDC 1월분·SG60 바우처 12월 31일 만료",
       "reward": "CDC 1월분 가구당 S$300, SG60 1인 S$600~800",
-      "desc": "CDC 바우처 2026년 1월분과 SG60 바우처는 12월 31일이 지나면 못 써요. 6월에 나온 CDC S$500은 2027년 말까지라서 1월분부터 먼저 쓰는 게 좋아요.",
+      "desc": "CDC 바우처 2026년 1월분과 SG60 바우처는 12월 31일이 지나면 못 써요. 6월에 나온 S$500은 2027년 말까지라 1월분부터 먼저 쓰고, 2027년 1월에는 S$300(2027년 말까지)이 새로 나와요.",
       "condition": "싱가포르 국민 대상이고, Singpass로 로그인해서 받아요",
       "end": "2026-12-31",
       "added": "2026-11-21",
@@ -20,7 +20,7 @@
       "en": {
         "title": "CDC (Jan) and SG60 vouchers expire 31 Dec",
         "reward": "CDC Jan S$300 per household, SG60 S$600–800 per person",
-        "desc": "CDC Vouchers 2026 (January) and SG60 Vouchers can't be used after 31 Dec. The June S$500 tranche lasts until end-2027, so spend the January ones first.",
+        "desc": "CDC Vouchers 2026 (January) and SG60 Vouchers can't be used after 31 Dec. The June S$500 tranche lasts until end-2027, so spend the January ones first; a new S$300 tranche (valid to end-2027) arrives in January 2027.",
         "condition": "For Singapore citizens. Claim by logging in with Singpass.",
         "cta": "How to claim"
       }
@@ -1976,6 +1976,78 @@
         ],
         "tip": "In your birthday month you get one free entry to Singapore Zoo, Bird Paradise, River Wonders or Rainforest Wild Adventure. It's for on-site ticket purchases only, and one accompanying adult must pay the full standard local rate.",
         "cta": "Join WildPass"
+      }
+    },
+    {
+      "id": "sg-sentosa-free-access",
+      "region": "sg",
+      "citizen_only": false,
+      "group": "free",
+      "icon": "🏝️",
+      "title": "센토사, 공짜로 들어가고 돌아다니기",
+      "tagline": "보드워크로 걸어 들어가면 0원, 섬 안 버스도 무료",
+      "saving": "센토사 익스프레스 S$4 아끼기",
+      "cost": "무료",
+      "desc": "비보시티 1층 F로비에서 시작하는 센토사 보드워크로 걸어 들어가면 섬 입장료를 안 내요. 섬 안을 도는 A·B·D 버스도 무료예요.",
+      "how": [
+        "하버프런트 MRT역에서 비보시티 1층 F로비(Lobby F)로 가요",
+        "센토사 보드워크를 따라 걸어서 섬에 들어가요",
+        "섬 안에서는 무료 A·B·D 버스로 이동해요"
+      ],
+      "tip": "걷기 더우면 비보시티 3층 L로비에서 센토사 익스프레스(S$4)를 타면 되고, 이지링크 카드로 낼 수 있어요. 자전거로 들어가도 무료예요.",
+      "url": "https://www.sentosa.com.sg/en/",
+      "cta": "센토사 안내 보기",
+      "source_url": "https://www.sentosa.com.sg/-/media/sentosa/discovery-guide/2026/sdg-jan-2026_en_r3-web.pdf?revision=75979426-d1fa-4817-bcd1-76fe21b2725d",
+      "added": "2026-12-30",
+      "en": {
+        "title": "Get into and around Sentosa for free",
+        "tagline": "Walk in via the Boardwalk for S$0, and island buses are free too",
+        "saving": "Skip the S$4 Sentosa Express fare",
+        "cost": "Free",
+        "desc": "Walk in along the Sentosa Boardwalk, which starts at VivoCity Lobby F (Level 1), and you pay no island admission. The A, B and D buses that loop around the island are free as well.",
+        "how": [
+          "From HarbourFront MRT, head to VivoCity Lobby F on Level 1",
+          "Walk along the Sentosa Boardwalk onto the island",
+          "Get around the island on the free A, B and D buses"
+        ],
+        "tip": "If it's too hot to walk, take the Sentosa Express (S$4) from VivoCity Lobby L on Level 3; EZ-Link cards are accepted. Cycling in is free too.",
+        "cta": "Sentosa info"
+      }
+    },
+    {
+      "id": "sg-changi-rewards",
+      "region": "sg",
+      "citizen_only": false,
+      "group": "cashback",
+      "icon": "🛫",
+      "title": "Changi Rewards (창이공항 무료 멤버십)",
+      "tagline": "공항·주얼·iShopChangi에서 쓴 돈을 포인트로",
+      "saving": "S$1당 1포인트(0.5%), 1,000포인트면 S$5 바우처",
+      "cost": "무료 (만 16세 이상)",
+      "desc": "창이공항, 주얼, iShopChangi에서 결제할 때 Changi Rewards e-카드를 보여주면 포인트가 쌓이는 무료 멤버십이에요. 한국을 자주 오가면 공항 쇼핑과 식사가 모여서 공항 바우처나 KrisFlyer 마일이 돼요.",
+      "how": [
+        "Changi 앱이나 홈페이지에서 Changi Account를 만들고 Changi Rewards에 가입해요",
+        "S$10 이상 결제할 때 e-카드를 보여줘요 (한 번 결제에 S$10 단위로 적립돼요)",
+        "1,000포인트는 S$5 공항 바우처로, 1,500포인트는 주얼에서도 쓰는 S$5 바우처로 바꿔요"
+      ],
+      "tip": "포인트는 적립 후 12개월째 말에 사라져요. 1년에 S$4,000 넘게 쓰면 Gold 등급이 돼서 적립이 두 배가 돼요.",
+      "url": "https://www.changiairport.com/en/rewards.html",
+      "cta": "가입하러 가기",
+      "source_url": "https://www.changiairport.com/en/rewards/faq.html",
+      "added": "2026-12-30",
+      "en": {
+        "title": "Changi Rewards (free Changi Airport membership)",
+        "tagline": "Turn spending at Changi, Jewel and iShopChangi into points",
+        "saving": "1 point per S$1 (0.5%); 1,000 points = S$5 voucher",
+        "cost": "Free (aged 16+)",
+        "desc": "A free membership that earns points when you show your Changi Rewards e-Card at Changi Airport, Jewel and iShopChangi. If you fly to Korea often, your airport shopping and meals add up to airport vouchers or KrisFlyer miles.",
+        "how": [
+          "Create a Changi Account in the Changi App or website and join Changi Rewards",
+          "Show your e-Card when you spend S$10 or more (points are counted per S$10 in each transaction)",
+          "Swap 1,000 points for a S$5 airport e-Voucher, or 1,500 points for a S$5 e-Voucher Flexi that also works at Jewel"
+        ],
+        "tip": "Points expire at the end of the 12th month after they're credited. Spend over S$4,000 in a year to reach Gold and double your earn rate.",
+        "cta": "Sign up"
       }
     }
   ]
