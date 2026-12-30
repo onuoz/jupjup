@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2026-12-30T00:23:16+08:00",
+  "updated": "2026-12-31T00:23:43+08:00",
   "deals": [
     {
       "id": "sg-cdc-jan2026-expiry",
@@ -793,28 +793,6 @@
       }
     },
     {
-      "id": "cjone-recap-stopwatch-2612",
-      "cat": "shop",
-      "region": "kr",
-      "type": "free",
-      "title": "CJ ONE 연말결산, 스톱워치 2.026초에 멈추면 2,026P",
-      "reward": "CJ ONE 포인트 2,026P (정확히 2.026초에 멈추면 바로 지급)",
-      "desc": "CJ ONE 앱의 'ONE말결산'에서 올해 첫 구매, 쌓고 쓴 포인트, 자주 산 브랜드 같은 내 기록을 볼 수 있어요. 기록을 확인한 뒤 스톱워치 게임 '2.026초 챌린지'에서 정확히 2.026초에 멈추면 2,026P를 바로 줘요.",
-      "condition": "CJ ONE 회원이면 돈 들이지 않고 할 수 있지만 시간을 정확히 맞혀야 포인트를 받고, 스톱워치 게임은 12월 30일까지예요.",
-      "end": "2026-12-30",
-      "added": "2026-12-25",
-      "url": "https://cjnews.cj.net/cj-one-%eb%a0%88%ec%bd%94%eb%93%9c%ed%8c%90%ec%97%90-%eb%8b%b4%ec%9d%80-%eb%82%98%ec%9d%98-2026%eb%85%84one%eb%a7%90%ea%b2%b0%ec%82%b0-%ec%a7%84%ed%96%89/",
-      "cta": "안내 보기",
-      "abroad": true,
-      "en": {
-        "title": "CJ ONE year in review: stop the stopwatch at 2.026s for 2,026 points",
-        "reward": "2,026 CJ ONE points, paid instantly if you stop at exactly 2.026 seconds",
-        "desc": "The 'ONE Year-End Recap' in the CJ ONE app shows your year, such as your first purchase, points earned and spent, and top brands. After checking it, play the '2.026-second challenge' stopwatch game and stop it at exactly 2.026 seconds to get 2,026 points right away.",
-        "condition": "Free for CJ ONE members, but you only get points if you hit the exact time, and the stopwatch game ends on 30 Dec.",
-        "cta": "Read notice"
-      }
-    },
-    {
       "id": "kal-lisbon-draw-2612",
       "cat": "air",
       "region": "kr",
@@ -961,6 +939,39 @@
         "desc": "From 15 to 31 Jan, National Gallery Singapore and venues across the Civic District host 'Pop. Power. Play.', a light festival themed on Pop art. The walk-through floor light installation along the Coleman Street Art Connector is on daily from 10am to midnight during the festival.",
         "condition": "Outdoor works are free for everyone regardless of nationality, but some talks and performances need paid tickets.",
         "cta": "View festival"
+      }
+    },
+    {
+      "id": "kal-oz-miles-merger-2612",
+      "cat": "air",
+      "region": "kr",
+      "type": "info",
+      "title": "아시아나 마일리지, 이제 대한항공 스카이패스로 바꿀 수 있어요",
+      "desc": "12월 17일 대한항공이 아시아나항공을 합병하면서 아시아나 마일리지를 스카이패스 마일로 바로 바꿀 수 있게 됐어요. 바꾸지 않아도 10년 동안 따로 보관되고, 대한항공 전 노선 보너스 항공권과 좌석 승급에 그대로 쓸 수 있어요.",
+      "points": [
+        "비행기를 타서 쌓은 마일은 1대1, 카드 등 제휴로 쌓은 마일은 1대0.82로 바뀌어요",
+        "대한항공 홈페이지의 아시아나 마일리지 전용 메뉴에서 신청하면 바로 바뀌고, 한 번 바꾸면 되돌릴 수 없어요",
+        "아시아나 마일과 스카이패스 마일은 한 항공권에 합쳐 쓸 수 없어서, 합치려면 먼저 바꿔야 해요",
+        "바꾼 마일의 유효기간은 원래 날짜 그대로이고, 10년이 지나면 남은 마일은 같은 비율로 자동 전환돼요"
+      ],
+      "start": "2026-12-17",
+      "badge": "12/17부터",
+      "added": "2026-12-31",
+      "url": "https://oneskypass.koreanair.com/contents/merger/asiana-miles",
+      "source_url": "https://www.koreanair.com/contents/footer/customer-support/notice/2026/2612-asiana-mileage",
+      "cta": "안내 보기",
+      "abroad": true,
+      "en": {
+        "title": "Asiana miles can now be converted to Korean Air SKYPASS",
+        "desc": "Since Korean Air merged with Asiana Airlines on 17 Dec, you can convert Asiana miles into SKYPASS miles right away. If you don't, they're kept separately for 10 years and still work for award tickets and upgrades on every Korean Air route.",
+        "points": [
+          "Miles earned from flying convert 1:1, and miles earned through cards and other partners convert at 1:0.82",
+          "Apply in the Asiana Mileage menu on the Korean Air website; conversion is instant and can't be undone",
+          "You can't combine Asiana and SKYPASS miles on one award, so convert first if you want to pool them",
+          "Converted miles keep their original expiry dates, and any Asiana miles left after 10 years convert automatically at the same ratios"
+        ],
+        "badge": "From 17 Dec",
+        "cta": "View guide"
       }
     }
   ],
@@ -2048,6 +2059,42 @@
         ],
         "tip": "Points expire at the end of the 12th month after they're credited. Spend over S$4,000 in a year to reach Gold and double your earn rate.",
         "cta": "Sign up"
+      }
+    },
+    {
+      "id": "sg-haw-par-villa",
+      "region": "sg",
+      "citizen_only": false,
+      "group": "free",
+      "icon": "🐉",
+      "title": "하우파 빌라 (Haw Par Villa)",
+      "tagline": "중국 신화·민담 조각이 가득한 옛 테마 공원, 입장 무료",
+      "saving": "공원 입장료 S$0",
+      "cost": "무료 (안쪽 지옥 박물관만 성인 S$20, 7~12세 S$10)",
+      "desc": "타이거밤을 만든 호(Aw) 형제가 지은 테마 공원으로, 중국 신화와 민담을 표현한 알록달록한 조각과 디오라마를 공짜로 둘러볼 수 있어요. 저승 세계를 다룬 지옥 박물관(Hell's Museum)만 따로 표를 사면 돼요.",
+      "how": [
+        "서클선 Haw Par Villa역(CC25)에서 내리면 입구까지 걸어서 1분이에요",
+        "공원은 매일 오전 9시~저녁 8시에 열고, 마지막 입장은 저녁 7시 30분이에요",
+        "지옥 박물관은 매일 오전 10시~저녁 6시(마지막 입장 5시)이고, 표는 현장이나 온라인에서 사요"
+      ],
+      "tip": "지옥 박물관은 저승 형벌 묘사가 꽤 적나라해서 어린아이와 갈 때는 미리 감안하세요. 싱가포르 국민은 SG Culture Pass 크레딧으로 박물관 표를 살 수 있어요.",
+      "url": "https://www.hawparvilla.sg/plan-your-visit/",
+      "cta": "방문 안내 보기",
+      "source_url": "https://www.hawparvilla.sg/park-faq/",
+      "added": "2026-12-31",
+      "en": {
+        "title": "Haw Par Villa",
+        "tagline": "A vintage theme park full of Chinese myth and folklore statues, free to enter",
+        "saving": "S$0 park entry",
+        "cost": "Free (only the Hell's Museum inside is paid: S$20 adults, S$10 ages 7 to 12)",
+        "desc": "Built by the Aw brothers behind Tiger Balm, this theme park lets you wander past colourful statues and dioramas from Chinese myths and folk tales for free. Only the Hell's Museum, about the afterlife, needs a ticket.",
+        "how": [
+          "Get off at Haw Par Villa station (CC25) on the Circle Line; the entrance is a one-minute walk",
+          "The park is open daily from 9am to 8pm, with last entry at 7:30pm",
+          "The Hell's Museum is open daily from 10am to 6pm (last entry 5pm); buy tickets on site or online"
+        ],
+        "tip": "The Hell's Museum shows afterlife punishments quite graphically, so keep that in mind with young kids. Singapore citizens can use SG Culture Pass credits for museum tickets.",
+        "cta": "Plan your visit"
       }
     }
   ]
