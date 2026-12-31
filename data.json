@@ -1,54 +1,7 @@
 {
   "version": 2,
-  "updated": "2026-12-31T00:23:43+08:00",
+  "updated": "2027-01-01T00:34:56+08:00",
   "deals": [
-    {
-      "id": "sg-cdc-jan2026-expiry",
-      "cat": "sg",
-      "type": "free",
-      "title": "CDC 1월분·SG60 바우처 12월 31일 만료",
-      "reward": "CDC 1월분 가구당 S$300, SG60 1인 S$600~800",
-      "desc": "CDC 바우처 2026년 1월분과 SG60 바우처는 12월 31일이 지나면 못 써요. 6월에 나온 S$500은 2027년 말까지라 1월분부터 먼저 쓰고, 2027년 1월에는 S$300(2027년 말까지)이 새로 나와요.",
-      "condition": "싱가포르 국민 대상이고, Singpass로 로그인해서 받아요",
-      "end": "2026-12-31",
-      "added": "2026-11-21",
-      "url": "https://vouchers.cdc.gov.sg/residents/how-to-claim-and-spend/",
-      "cta": "받는 법 보기",
-      "region": "sg",
-      "source_url": "https://ask.gov.sg/kampungspirit/questions/cmuou0g9m00br4g01b0tkbd2x",
-      "citizen_only": true,
-      "en": {
-        "title": "CDC (Jan) and SG60 vouchers expire 31 Dec",
-        "reward": "CDC Jan S$300 per household, SG60 S$600–800 per person",
-        "desc": "CDC Vouchers 2026 (January) and SG60 Vouchers can't be used after 31 Dec. The June S$500 tranche lasts until end-2027, so spend the January ones first; a new S$300 tranche (valid to end-2027) arrives in January 2027.",
-        "condition": "For Singapore citizens. Claim by logging in with Singpass.",
-        "cta": "How to claim"
-      }
-    },
-    {
-      "id": "musinsa-offline-checkin-2611",
-      "cat": "shop",
-      "region": "kr",
-      "type": "free",
-      "title": "무신사 오프라인 매장 체크인 적립",
-      "reward": "체크인마다 무신사머니, 스탬프 모으면 사은품",
-      "desc": "전국 무신사·29CM 오프라인 매장의 체크인 스테이션에 휴대폰을 대면 구매 없이 무신사머니를 줘요. 스탬프를 모으면 한정 사은품도 받을 수 있어요.",
-      "condition": "NFC 되는 폰과 본인인증·마케팅 수신 동의가 필요하고, 받은 머니는 3일 안에 써야 해요.",
-      "start": "2026-11-03",
-      "end": "2026-12-31",
-      "added": "2026-11-22",
-      "url": "https://www.musinsa.com/events/checkin/3/onboarding",
-      "source_url": "https://www.musinsa.com/content/1566699932019111639",
-      "cta": "이벤트 보기",
-      "abroad": false,
-      "en": {
-        "title": "Musinsa store check-in rewards",
-        "reward": "Musinsa Money per check-in, gifts for stamps",
-        "desc": "Tap your phone at the check-in station in Musinsa or 29CM stores in Korea to get Musinsa Money without buying anything. Collect stamps for limited gifts.",
-        "condition": "Needs an NFC phone, ID verification and marketing consent. Use the money within 3 days.",
-        "cta": "View promotion"
-      }
-    },
     {
       "id": "kosaf-scholarship-2027-1-2611",
       "cat": "gov",
@@ -71,53 +24,6 @@
         "desc": "Round 1 applications open at 9am on 24 Nov. Family members must also give consent before screening starts.",
         "condition": "For undergraduates in Korea. Student applications close 7 Jan 6pm, family consent 14 Jan 6pm.",
         "cta": "Apply"
-      }
-    },
-    {
-      "id": "energy-voucher-2026-2611",
-      "cat": "gov",
-      "region": "kr",
-      "type": "free",
-      "title": "2026 에너지바우처 12월 31일 신청 마감",
-      "reward": "냉·난방비 바우처 (가구 평균 약 36.7만 원)",
-      "desc": "취약계층의 냉·난방비를 지원하는 에너지바우처를 연말까지 신청할 수 있어요. 등유나 LPG로 난방하는 가구는 추가 지원도 있어요.",
-      "condition": "생계·의료·주거·교육급여 수급 가구 중 노인, 영유아, 장애인, 임산부 등이 함께 사는 가구가 대상이에요.",
-      "start": "2026-06-15",
-      "end": "2026-12-31",
-      "added": "2026-11-22",
-      "url": "https://www.energyv.or.kr",
-      "source_url": "https://www.bokjiro.go.kr/ssis-tbu/cms/pc/customer/notice/1309896_1141.html",
-      "cta": "신청하러 가기",
-      "abroad": false,
-      "en": {
-        "title": "2026 Energy Voucher: apply by 31 Dec",
-        "reward": "Heating and cooling voucher (about ₩367k per household on average)",
-        "desc": "Support for heating and cooling bills for vulnerable households is open until year-end. Extra support for homes heated with kerosene or LPG.",
-        "condition": "Welfare-recipient households living with seniors, infants, people with disabilities or pregnant women.",
-        "cta": "Apply"
-      }
-    },
-    {
-      "id": "sg-activesg-sg60-credits-2611",
-      "cat": "sg",
-      "region": "sg",
-      "type": "info",
-      "title": "SG60 ActiveSG 크레딧, 올해 한 번 써야 연장돼요",
-      "reward": "S$100 크레딧 사용기한 2027년 말로 연장",
-      "desc": "SG60 때 받은 ActiveSG 크레딧은 올해 결제 기록이 없으면 12월 31일에 사라져요. 올해 안에 시설 예약이나 이용권을 한 번만 결제해도 2027년 12월 31일까지 쓸 수 있어요.",
-      "condition": "MyActiveSG+ 앱에서 본인 명의로 결제해야 하고, 자녀 크레딧은 자녀마다 따로 결제해야 해요.",
-      "end": "2026-12-31",
-      "added": "2026-11-22",
-      "url": "https://ask.gov.sg/activesg/questions/cm82zqf5m00952v9vemzctz75",
-      "source_url": "https://ask.gov.sg/activesg/questions/cm82zr7jc009a2v9vv6040tod",
-      "cta": "확인하기",
-      "citizen_only": true,
-      "en": {
-        "title": "SG60 ActiveSG credits: use once this year to extend",
-        "reward": "S$100 credits extended to end-2027",
-        "desc": "SG60 ActiveSG credits expire on 31 Dec if you haven't used them this year. One booking or pass purchase this year extends them to 31 Dec 2027.",
-        "condition": "Pay in your own name in the MyActiveSG+ app. Each child's credits need their own payment.",
-        "cta": "Check"
       }
     },
     {
@@ -168,63 +74,6 @@
       }
     },
     {
-      "id": "kal-oz-miles-expiry-2026",
-      "cat": "air",
-      "region": "kr",
-      "type": "info",
-      "title": "2016년에 쌓은 항공 마일리지, 12월 31일 소멸",
-      "desc": "대한항공·아시아나 마일리지는 유효기간이 10년이라 2016년에 탑승하거나 적립한 마일리지가 올해 12월 31일(한국 시각)이 지나면 사라져요. 대한항공 앱이나 홈페이지의 [마이페이지 > 보유 마일리지]에서 소멸 예정 마일리지를 확인하고 그 전에 써두세요.",
-      "points": [
-        "소멸된 마일리지는 돌려받을 수 없어요",
-        "12월 17일 통합 뒤에는 아시아나 마일리지도 대한항공 계정에 따로 보관되고, 원래 유효기간이 그대로예요",
-        "아시아나 마일리지를 스카이패스로 바꿔도 유효기간은 안 늘어나고, 한 번 바꾸면 취소가 안 돼요 (탑승 적립 1대1, 제휴 적립 1대0.82)",
-        "아시아나 다이아몬드 이상 회원은 유효기간이 12년이에요",
-        "가족 합산은 승인까지 며칠 걸리니 미리 등록하세요",
-        "항공권이 부담되면 캐시앤마일즈로 소액도 쓸 수 있어요"
-      ],
-      "end": "2026-12-31",
-      "added": "2026-11-25",
-      "url": "https://www.koreanair.com/contents/footer/customer-support/notice/2026/2612-mileage-expiration",
-      "source_url": "https://www.koreanair.com/contents/merger/asiana-miles",
-      "cta": "소멸 공지 보기",
-      "abroad": true,
-      "en": {
-        "title": "Airline miles earned in 2016 expire on 31 Dec",
-        "desc": "Korean Air and Asiana miles are valid for 10 years, so miles from flights or earnings in 2016 expire after 31 Dec (Korea time). Check your expiring miles under My Page in the Korean Air app or website and use them before then.",
-        "points": [
-          "Expired miles can't be restored",
-          "Since the 17 Dec merger, Asiana miles sit separately in your Korean Air account with their original expiry dates",
-          "Converting Asiana miles to SKYPASS doesn't extend expiry and can't be undone (flight miles 1:1, partner miles 1:0.82)",
-          "Asiana Diamond members and above get 12 years of validity",
-          "Family mileage pooling takes a few days to approve, so register early",
-          "If a ticket is too much, Cash & Miles lets you use small amounts"
-        ],
-        "cta": "View expiry notice"
-      }
-    },
-    {
-      "id": "kb-wkbl-quiz-2611",
-      "cat": "etc",
-      "region": "kr",
-      "type": "entry",
-      "title": "KB스타뱅킹 여자농구 퀴즈 풀고 굿즈 추첨",
-      "reward": "추첨으로 165명에게 KB스타즈 유니폼·후드·사인볼 등",
-      "desc": "KB스타뱅킹 앱에서 여자프로농구 대회 공식 이름을 맞히는 퀴즈에 응모하면 추첨으로 KB스타즈 굿즈를 줘요. 힌트는 '2천만이 선택한 KB스타뱅킹'이에요.",
-      "condition": "KB스타뱅킹에 가입하면 누구나 응모할 수 있고, 올해 말까지 진행해요.",
-      "end": "2026-12-31",
-      "added": "2026-11-25",
-      "url": "https://www.metroseoul.co.kr/article/20261101500136",
-      "cta": "자세히 보기",
-      "abroad": true,
-      "en": {
-        "title": "KB Star Banking women's basketball quiz draw",
-        "reward": "165 winners get KB Stars goods such as jerseys, hoodies and signed balls",
-        "desc": "Answer a quiz on the official name of the women's pro basketball league in the KB Star Banking app to enter a draw for KB Stars goods. Hint: \"2천만이 선택한 KB스타뱅킹\".",
-        "condition": "Anyone signed up to KB Star Banking can enter. Runs until the end of the year.",
-        "cta": "Learn more"
-      }
-    },
-    {
       "id": "sg-jewel-christmas-2611",
       "cat": "sg",
       "region": "sg",
@@ -249,35 +98,6 @@
       }
     },
     {
-      "id": "youthpass-expire-2612",
-      "cat": "gov",
-      "region": "kr",
-      "type": "info",
-      "title": "청년문화예술패스 포인트 12월 31일 소멸",
-      "desc": "2006·2007년생이 받은 올해 청년문화예술패스 지원금은 12월 31일까지만 쓸 수 있어요. 남은 포인트로 공연·영화 예매나 책 구입을 미리 해두세요.",
-      "points": [
-        "사용처: NOL·YES24·티켓링크·멜론티켓 공연, CGV·메가박스·롯데시네마 영화, 서점ON·YES24 도서",
-        "12월 31일까지 예매를 취소하면 포인트가 다시 돌아와요",
-        "2027년부터는 만 19~34세로 넓어지고 스포츠도 쓸 수 있게 바뀌어요"
-      ],
-      "end": "2026-12-31",
-      "added": "2026-11-26",
-      "url": "https://www.korea.kr/multi/visualNewsView.do?newsId=148975643",
-      "source_url": "https://m.korea.kr/news/policyNewsView.do?newsId=148975528",
-      "cta": "안내 보기",
-      "abroad": false,
-      "en": {
-        "title": "Youth Culture & Arts Pass points expire 31 Dec",
-        "desc": "This year's Youth Culture & Arts Pass credit for those born in 2006–2007 can only be used until 31 Dec. Spend what's left on shows, films or books before then.",
-        "points": [
-          "Where to use: shows on NOL, YES24, TicketLink and Melon Ticket; films at CGV, Megabox and Lotte Cinema; books at 서점ON and YES24",
-          "Cancel a booking by 31 Dec and the points come back",
-          "From 2027 the pass covers ages 19–34 and adds sports"
-        ],
-        "cta": "Read notice"
-      }
-    },
-    {
       "id": "sg-gardens-a-glow-2026",
       "cat": "sg",
       "region": "sg",
@@ -299,29 +119,6 @@
         "desc": "From 5 Dec to 3 Jan, decorated trees, light installations and festive displays fill the Singapore Botanic Gardens. The Gardens are open 5am to midnight daily with free entry.",
         "condition": "Free for everyone to visit. Decorating a tree yourself needs a donation of S$800 or more to the Garden City Fund.",
         "cta": "View event"
-      }
-    },
-    {
-      "id": "hanasec-taekwonv-checkin-2611",
-      "cat": "etc",
-      "region": "kr",
-      "type": "free",
-      "title": "하나증권V 태권브이 출석하고 주식 쿠폰 받기",
-      "reward": "5일 출석하면 국내주식 쿠폰 최대 1만 원 + 한정판 피규어 추첨",
-      "desc": "하나증권V 앱 이벤트 페이지에서 매일 출석하고 5일을 채우면 국내주식 매수 쿠폰을 최대 1만 원 받아요. 출석할 때마다 태권브이 50주년 한정판 피규어(190명) 추첨권도 쌓여요.",
-      "condition": "쿠폰으로 주식을 사려면 하나증권 계좌가 있어야 하고, 11월 19일 이후 처음 계좌를 만든 사람은 추첨권을 두 배로 받아요.",
-      "end": "2026-12-31",
-      "added": "2026-11-27",
-      "url": "https://www.newspim.com/news/view/20261126000161",
-      "source_url": "https://www.consumuch.com/news/articleView.html?idxno=79675",
-      "cta": "기사 보기",
-      "abroad": true,
-      "en": {
-        "title": "Hana Securities 'Taekwon V' check-in: earn a stock coupon",
-        "reward": "Domestic stock coupon up to ₩10,000 after 5 check-ins + limited figure draw",
-        "desc": "Check in daily on the event page in the Hana Securities V app; after 5 days you get a Korean stock purchase coupon worth up to ₩10,000. Each check-in also earns entries for a Taekwon V 50th anniversary limited figure (190 winners).",
-        "condition": "You need a Hana Securities account to use the coupon. Accounts opened for the first time after 19 Nov earn double draw entries.",
-        "cta": "Read article"
       }
     },
     {
@@ -372,77 +169,6 @@
       }
     },
     {
-      "id": "sg-mbsc2027-pacx-2612",
-      "cat": "sg",
-      "region": "sg",
-      "type": "free",
-      "title": "마리나베이 카운트다운 2027, PACX 나이츠 무료 입장·불꽃놀이",
-      "reward": "아시아 팝컬처 축제 PACX Nights 무료 입장, 12월 31일 불꽃놀이 무료 관람",
-      "desc": "12월 23일부터 31일까지 베이프런트 이벤트 스페이스에서 아시아 팝컬처 축제 PACX Nights가 무료로 열리고, 26~31일 저녁 8시~10시 30분에는 풀러턴 호텔 외벽에 조명 작품이 비춰져요. 12월 31일 밤 10시 30분부터 새해 첫 몇 분까지 마리나베이에서 네 번에 나눠 불꽃놀이를 해요.",
-      "condition": "12월 31일 밤에는 PACX 입장 인원이 제한될 수 있어서 일찍 가는 게 좋아요.",
-      "start": "2026-12-23",
-      "end": "2026-12-31",
-      "added": "2026-11-30",
-      "url": "https://www.marinabaycountdown.gov.sg/",
-      "source_url": "https://www.ura.gov.sg/news/media/pr26-82/",
-      "cta": "행사 안내 보기",
-      "citizen_only": false,
-      "en": {
-        "title": "Marina Bay Singapore Countdown 2027: free PACX Nights and fireworks",
-        "reward": "Free entry to the PACX Nights Asian pop-culture festival and free 31 Dec fireworks",
-        "desc": "PACX Nights, a free Asian pop-culture festival, runs at the Bayfront Event Space from 23 to 31 Dec, and light artworks are projected on The Fullerton Hotel from 8pm to 10.30pm on 26–31 Dec. On 31 Dec, a four-part fireworks show over Marina Bay starts at 10.30pm and runs into the first minutes of 2027.",
-        "condition": "PACX capacity may be limited on New Year's Eve, so go early.",
-        "cta": "View event info"
-      }
-    },
-    {
-      "id": "hanamoney-treasure-2612",
-      "cat": "card",
-      "region": "kr",
-      "type": "free",
-      "title": "하나머니 보물찾기, 매일 보석 골라 상금 나눠 받기",
-      "reward": "하루 상금(평일 200만 원, 주말 300만 원, 목요일 최대 1,000만 원)을 당첨자끼리 하나머니로 나눠요",
-      "desc": "하나머니 앱 '보물찾기'에서 광고를 하나 보고 보석 네 개 중 하나를 하루 한 번 고르면 돼요. 자정이 지나면 가장 적게 선택된 보석이 당첨되고, 그 보석을 고른 사람들이 그날 상금을 나눠 받아요.",
-      "condition": "하나머니 앱 이용자면 참여할 수 있고, 12월 한 달 동안 진행해요.",
-      "start": "2026-12-01",
-      "end": "2026-12-31",
-      "added": "2026-12-01",
-      "url": "https://www.newspim.com/news/view/20261130001231",
-      "source_url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509425",
-      "cta": "기사 보기",
-      "abroad": true,
-      "en": {
-        "title": "Hana Money Treasure Hunt: pick a gem daily and share the prize",
-        "reward": "Winners split each day's prize in Hana Money (₩2M on weekdays, ₩3M on weekends, up to ₩10M on Thursdays)",
-        "desc": "In the Hana Money app's 'Treasure Hunt', watch one ad and pick one of four gems once a day. After midnight the least-picked gem wins, and everyone who chose it splits that day's prize.",
-        "condition": "Open to Hana Money app users throughout December.",
-        "cta": "Read article"
-      }
-    },
-    {
-      "id": "kbank-manbogi-launch-2612",
-      "cat": "etc",
-      "region": "kr",
-      "type": "entry",
-      "title": "케이뱅크 '뚜벅뚜벅 만보기' 가입하고 현금 추첨",
-      "reward": "추첨으로 2,000명에게 1천 원~30만 원 (중복 당첨 가능)",
-      "desc": "케이뱅크 앱 이벤트 페이지에서 참여 버튼을 누르고 새 만보기 서비스에 가입하면 1,000명을 뽑아 1천 원을 줘요. 7일 챌린지에 참여하면 950명에게 5천 원, 챌린지에 성공하면 50명에게 30만 원을 추첨해 줘요.",
-      "condition": "케이뱅크 앱 회원이어야 하고, 당첨자를 뽑을 때까지 만보기 가입을 유지해야 해요.",
-      "end": "2026-12-31",
-      "added": "2026-12-02",
-      "url": "https://www.newspim.com/news/view/20261130000346",
-      "source_url": "https://www.ftoday.co.kr/news/articleView.html?idxno=370868",
-      "cta": "기사 보기",
-      "abroad": true,
-      "en": {
-        "title": "Kbank: join the new step counter for a cash draw",
-        "reward": "2,000 winners get ₩1,000 to ₩300,000 (you can win more than once)",
-        "desc": "Tap join on the event page in the Kbank app and sign up for the new step counter to enter a draw for ₩1,000 (1,000 winners). Joining the 7-day challenge enters you for ₩5,000 (950 winners), and completing it for ₩300,000 (50 winners).",
-        "condition": "You need a Kbank app account and must keep the step counter on until the draw.",
-        "cta": "Read article"
-      }
-    },
-    {
       "id": "yeogi-cruise-draw-2612",
       "cat": "etc",
       "region": "kr",
@@ -490,193 +216,6 @@
       }
     },
     {
-      "id": "hana1q-playground-checkin-2612",
-      "cat": "etc",
-      "region": "kr",
-      "type": "entry",
-      "title": "하나원큐 놀이터 12월 출석체크, 별도장 모아 씨앗호떡 추첨",
-      "reward": "추첨으로 750명에게 이디야 씨앗호떡 모바일 쿠폰",
-      "desc": "하나원큐 '놀이터'에서 매일 '오늘의 도장 찍기' 버튼을 3초 누르면 별도장이 찍히고, 많이 모을수록 당첨 확률이 올라가요. 11일과 21일에는 별도장을 더 줘요.",
-      "condition": "만 14세 이상 하나원큐 정회원이면서 놀이터를 구독해야 하고, 당첨자는 2027년 1월 22일까지 따로 안내해요.",
-      "start": "2026-12-01",
-      "end": "2026-12-31",
-      "added": "2026-12-08",
-      "url": "https://www.kebhana.com/cont/news/news02/1529760_115431.jsp",
-      "cta": "이벤트 보기",
-      "abroad": true,
-      "en": {
-        "title": "Hana 1Q Playground December check-in: collect stamps for a hotteok draw",
-        "reward": "Draw for 750 Ediya seed-hotteok mobile coupons",
-        "desc": "In the Hana 1Q app's 'Playground', hold the 'Today's stamp' button for 3 seconds each day to earn a star stamp; the more stamps, the better your odds. You get extra stamps on the 11th and 21st.",
-        "condition": "For full Hana 1Q members aged 14+ who subscribe to Playground; winners are notified individually by 22 Jan 2027.",
-        "cta": "View event"
-      }
-    },
-    {
-      "id": "sg-esplanade-come-together-2612",
-      "cat": "sg",
-      "region": "sg",
-      "type": "free",
-      "title": "에스플러네이드 Come Together, 12월 저녁마다 무료 공연",
-      "reward": "무료 라이브 공연 (표 없이 바로 관람)",
-      "desc": "에스플러네이드가 12월 31일까지 콘코스와 바닷가 야외극장(DBS Foundation Outdoor Theatre)에서 거의 매일 저녁 무료 공연을 열어요. 날마다 출연진과 시간이 달라서 공식 페이지에서 그날 일정을 보고 가면 돼요.",
-      "condition": "누구나 볼 수 있고 무료 공연은 표를 따로 주지 않으며, 야외 공연은 날씨에 따라 바뀔 수 있어요.",
-      "start": "2026-12-01",
-      "end": "2026-12-31",
-      "added": "2026-12-12",
-      "url": "https://www.esplanade.com/whats-on/festivals-and-series/come-together/2026",
-      "cta": "공연 일정 보기",
-      "citizen_only": false,
-      "en": {
-        "title": "Esplanade's Come Together: free concerts most evenings in December",
-        "reward": "Free live music, no tickets needed",
-        "desc": "Until 31 Dec, Esplanade hosts free shows almost every evening at the Concourse and the waterfront DBS Foundation Outdoor Theatre. Line-ups and times change daily, so check the official page for that day's schedule.",
-        "condition": "Open to everyone with no tickets issued for free shows; outdoor shows may change with the weather.",
-        "cta": "View schedule"
-      }
-    },
-    {
-      "id": "sg-one-countdown-2027-2612",
-      "cat": "sg",
-      "region": "sg",
-      "type": "free",
-      "title": "새해 카운트다운, 칼랑·동네 6곳에서 무료 불꽃놀이",
-      "reward": "무료 불꽃놀이와 공연 (무료 구역은 표 없이 입장)",
-      "desc": "12월 31일 더 칼랑(The Kallang)에서 밤 9시부터 자정까지 네 번에 나눠 모두 35분 동안 불꽃놀이를 하고, OCBC 스퀘어와 워터스포츠센터 2층 구역은 무료로 즐길 수 있어요. PA도 분레이·킷홍·이순·펑골·탐피네스·우드랜즈 6곳에서 동네 카운트다운을 열고, 원펑골·탐피네스·우드랜즈 워터프런트에서는 불꽃놀이도 해요.",
-      "condition": "누구나 갈 수 있지만 칼랑 콘서트·비치클럽과 킷홍 동네 행사는 표가 필요하고, 시간은 바뀔 수 있어요.",
-      "start": "2026-12-31",
-      "end": "2026-12-31",
-      "added": "2026-12-13",
-      "url": "https://www.thekallang.com.sg/en/things-to-do/events/the-kallang-countdown.html",
-      "source_url": "https://www.pa.gov.sg/our-programmes/nationalcelebrations/countdown/",
-      "cta": "행사 안내 보기",
-      "citizen_only": false,
-      "en": {
-        "title": "New Year countdown: free fireworks at The Kallang and 6 heartland sites",
-        "reward": "Free fireworks and performances (no tickets for the free zones)",
-        "desc": "On 31 Dec, The Kallang runs 35 minutes of fireworks in four bursts between 9pm and midnight, and the OCBC Square and Water Sports Centre (Level 2) zones are free. The People's Association also hosts heartland countdowns at Boon Lay, Keat Hong, Nee Soon, Punggol, Tampines and Woodlands, with fireworks at One Punggol, Tampines and Woodlands Waterfront.",
-        "condition": "Open to all, but The Kallang's concert and beach club and the Keat Hong heartland event need tickets; timings may change.",
-        "cta": "View event details"
-      }
-    },
-    {
-      "id": "nh-allone-yearend-thanks-2612",
-      "cat": "etc",
-      "region": "kr",
-      "type": "entry",
-      "title": "NH올원뱅크 '올원 연말 감사제', 응모하고 골드바·케이크 추첨",
-      "reward": "골드바 3돈, 닌텐도 스위치2, 투썸 스초생 케이크, 맥도날드 불고기버거 세트 등 (1,706명 추첨)",
-      "desc": "NH올원뱅크 앱 이벤트 페이지에서 응모하면 반클리프 펜던트, 골드바 3돈, 닌텐도 스위치2, 10주년 기프트 박스, 투썸 케이크, 맥도날드 버거 세트를 추첨해요. 한 해 수고한 나에게 격려 댓글을 남기면 320명을 뽑아 메가커피 카페라떼도 줘요.",
-      "condition": "NH올원뱅크를 쓰는 고객이면 누구나 참여할 수 있어요.",
-      "end": "2026-12-31",
-      "added": "2026-12-14",
-      "url": "https://www.mediapen.com/news/view/1143356",
-      "source_url": "https://www.thepublic.kr/news/articleView.html?idxno=330580",
-      "cta": "기사 보기",
-      "abroad": true,
-      "en": {
-        "title": "NH All One Bank year-end thanks event: enter to win a gold bar or cake",
-        "reward": "Gold bar (11.25g), Nintendo Switch 2, Twosome Place cake, McDonald's Bulgogi Burger set and more (1,706 winners)",
-        "desc": "Enter on the event page in the NH All One Bank app for a draw that includes a Van Cleef pendant, a gold bar, Nintendo Switch 2, a 10th-anniversary gift box, Twosome Place cakes and McDonald's burger sets. Leave yourself an encouraging comment for the year and you could also be one of 320 people to get a Mega Coffee café latte.",
-        "condition": "Open to anyone who uses NH All One Bank.",
-        "cta": "Read article"
-      }
-    },
-    {
-      "id": "sg-sentosa-countdown-2027-2612",
-      "cat": "sg",
-      "region": "sg",
-      "type": "free",
-      "title": "센토사 새해 카운트다운, 태민 무료 공연과 두 해변 불꽃놀이",
-      "reward": "무료 카운트다운 공연·해변 영화·자정 불꽃놀이",
-      "desc": "12월 31일 실로소 비치에서 오후 4시부터 무료 'Mediacorp Let's Celebrate 2027'이 열리고 K팝 가수 태민이 헤드라이너로 나와요. 팔라완 비치는 표나 예약 없이 오후 5시부터 해변 영화와 DJ 공연을 하고, 자정에는 두 해변에서 10분씩 동시에 불꽃놀이를 해요.",
-      "condition": "누구나 갈 수 있지만 Coastes·Ola Beach Club 같은 업체 파티는 유료이고, 태민 공연 시간은 아직 안 나왔어요.",
-      "start": "2026-12-31",
-      "end": "2026-12-31",
-      "added": "2026-12-14",
-      "url": "https://www.sentosa.com.sg/countdown",
-      "source_url": "https://www.sentosa.gov.sg/resources/mediacorp-let-s-celebrate-2027--k-pop-icon-taemin-headlines--out-of-this-world--beachfront-countdown/",
-      "cta": "행사 안내 보기",
-      "citizen_only": false,
-      "en": {
-        "title": "Sentosa countdown: free Taemin show and twin-beach fireworks",
-        "reward": "Free countdown show, beach movies and midnight fireworks",
-        "desc": "On 31 Dec, Mediacorp Let's Celebrate 2027 at Siloso Beach is free from 4pm, with K-pop star Taemin headlining. Palawan Beach needs no tickets or bookings, with beach movies from 5pm and a DJ set, and at midnight both beaches launch 10-minute fireworks in sync.",
-        "condition": "Open to all, but third-party parties such as Coastes and Ola Beach Club are ticketed, and Taemin's set time hasn't been announced.",
-        "cta": "View event details"
-      }
-    },
-    {
-      "id": "kakaopay-chapssaltteok-2612",
-      "cat": "kakao",
-      "region": "kr",
-      "type": "free",
-      "title": "카카오페이 '찹쌀떡 숨은 행운 찾기', 만들기만 해도 25P",
-      "reward": "카카오페이포인트 25P, 결과를 공유하면 300P 더",
-      "desc": "카카오페이 이벤트 페이지에서 원하는 속재료를 골라 나만의 찹쌀떡을 만들면 25P를 줘요. 결과를 지인에게 공유하면 300P를 더 받고, 공유받은 사람도 10P를 받아요.",
-      "condition": "카카오페이 이용자 대상이고, 기사에는 '연말까지'로만 나와서 정확한 마감일은 앱에서 확인해 주세요.",
-      "end": "2026-12-31",
-      "added": "2026-12-15",
-      "url": "https://www.ftoday.co.kr/news/articleView.html?idxno=371985",
-      "source_url": "https://www.econovill.com/news/articleView.html?idxno=760711",
-      "cta": "기사 보기",
-      "abroad": true,
-      "en": {
-        "title": "Kakao Pay 'Find Hidden Luck in Chapssaltteok': 25P just for making one",
-        "reward": "25 Kakao Pay points, plus 300P more when you share",
-        "desc": "Pick your fillings on the Kakao Pay event page to make your own chapssaltteok (sticky rice cake) and get 25P. Share the result with a friend for 300P more, and they get 10P too.",
-        "condition": "For Kakao Pay users; reports only say it runs until year-end, so check the exact end date in the app.",
-        "cta": "Read article"
-      }
-    },
-    {
-      "id": "sg-nationalmuseum-bts-2612",
-      "cat": "sg",
-      "region": "sg",
-      "type": "free",
-      "title": "국립박물관 BTS 댄스 미러, 12월 31일까지 무료 체험",
-      "reward": "1층 BTS 댄스 미러 무료 체험",
-      "desc": "싱가포르 국립박물관 1층의 BTS THE CITY ARIRANG 댄스 미러는 12월 31일까지 매일 오전 10시~저녁 7시에 무료로 해볼 수 있어요. 외벽 조명(23일까지)과 랜덤플레이댄스(18일)는 이미 끝났어요.",
-      "condition": "무료이고 예약 없이 바로 가면 돼요.",
-      "start": "2026-12-01",
-      "end": "2026-12-31",
-      "added": "2026-12-16",
-      "url": "https://www.nationalmuseum.nhb.gov.sg/whats-on/programme/bts-the-city-arirang/events",
-      "cta": "행사 안내 보기",
-      "citizen_only": false,
-      "en": {
-        "title": "BTS Dance Mirror at the National Museum, free until 31 Dec",
-        "reward": "Free BTS Dance Mirror on Level 1",
-        "desc": "The BTS THE CITY ARIRANG Dance Mirror on Level 1 of the National Museum of Singapore is free to try daily from 10am to 7pm until 31 Dec. The façade light-up (to 23 Dec) and the random play dance (18 Dec) have already ended.",
-        "condition": "Free, with no registration required.",
-        "cta": "View event details"
-      }
-    },
-    {
-      "id": "sg-frx-merry-surprises-2612",
-      "cat": "sg",
-      "region": "sg",
-      "type": "free",
-      "title": "프레이저스 몰 앱(FRx) 매일 무료 카드 뽑기",
-      "reward": "FRx 포인트(총 200만 포인트 이상) 또는 스즈키 e VITARA 자동차 추첨권",
-      "desc": "FRx 앱 첫 화면 배너에서 하루 한 번 체크인하면 카드 6장 중 하나를 골라 바로 상품을 확인해요. 코즈웨이 포인트, 탐피네스 1 같은 프레이저스 쇼핑몰에서 '오늘의 아이템' QR을 찍으면 하루 한 번 더 뽑을 수 있어요.",
-      "condition": "만 18세 이상 싱가포르 거주자면 무료 가입만으로 참여할 수 있고, 추첨 경품은 국민·영주권자·취업비자 소지자만 받을 수 있어요.",
-      "start": "2026-11-13",
-      "end": "2026-12-31",
-      "added": "2026-12-17",
-      "url": "https://www.frasersexperience.com/whats-on/promotions/merry-little-surprises",
-      "source_url": "https://www.frasersexperience.com/whats-on/promotions/christmas-2026-terms-and-conditions",
-      "cta": "게임 안내 보기",
-      "citizen_only": false,
-      "en": {
-        "title": "Frasers malls app (FRx): free daily card pick",
-        "reward": "FRx Points (over 2 million in total) or lucky draw chances for a Suzuki e VITARA",
-        "desc": "Check in once a day from the banner on the FRx app home page and pick one of six cards for an instant prize. Scan the 'Item of the Day' QR code at a Frasers mall such as Causeway Point or Tampines 1 for one more play a day.",
-        "condition": "Free for Singapore residents aged 18 and above who sign up; the lucky draw is only for citizens, PRs and work pass holders.",
-        "cta": "View game details"
-      }
-    },
-    {
       "id": "epic-holiday-free-games-2612",
       "cat": "etc",
       "region": "global",
@@ -697,29 +236,6 @@
         "desc": "The Epic Games Store is giving away paid games during its Holiday Sale. From 18 Dec the free game changes at midnight Singapore time (1am Korea), and anything you claim within the day is yours to keep.",
         "condition": "All you need is a free account: no card, and you can claim from your iPhone browser, though you need a PC to play. Epic hasn't said when the daily drops end (the sale runs until 7 Jan).",
         "cta": "See today's free game"
-      }
-    },
-    {
-      "id": "11st-yearend-settlement-2612",
-      "cat": "shop",
-      "region": "kr",
-      "type": "free",
-      "title": "11번가 '연말정산', 올해 산 적 있으면 응모만 해도 포인트",
-      "reward": "11페이 포인트 최대 5만 P (5종 중 하나 무작위, 참여자 모두 지급)",
-      "desc": "11번가 이벤트 페이지에서 응모 버튼만 누르면 5만·1만·5천 P 등 5종 중 하나의 11페이 포인트를 무작위로 받아요. 올해 주문한 날 수와 가장 많이 주문한 날 같은 내 쇼핑 기록도 같이 볼 수 있어요.",
-      "condition": "올해 1~11월에 11번가에서 한 번이라도 산 회원이면 금액과 상관없이 새로 사지 않고 참여할 수 있어요.",
-      "end": "2026-12-31",
-      "added": "2026-12-19",
-      "url": "https://www.viva100.com/article/20261214500054",
-      "source_url": "https://www.insightkorea.co.kr/news/articleView.html?idxno=261215",
-      "cta": "기사 보기",
-      "abroad": true,
-      "en": {
-        "title": "11st 'Year-End Settlement': points just for entering if you shopped this year",
-        "reward": "Up to 50,000 11Pay points (one of 5 amounts at random; every entrant gets some)",
-        "desc": "Tap the entry button on the 11st event page to get one of five 11Pay point amounts at random, such as 50,000, 10,000 or 5,000. The page also shows your shopping year in review, like how many days you ordered and your busiest order day.",
-        "condition": "Any 11st member who bought at least once from January to November this year can join, with no new purchase and no minimum spend.",
-        "cta": "Read article"
       }
     },
     {
@@ -790,52 +306,6 @@
         "desc": "From 21 to 31 Jan, during Singapore Art Week, Singapore Art Museum at Tanjong Pagar Distripark is free for everyone, including most exhibitions, artist talks, guided tours and film screenings. It opens 10am–7pm, and until 9pm on 22, 23, 29 and 30 Jan.",
         "condition": "Free for all, but some tours and performances need registration, and the POST-POST programme on 22–24 Jan (S$10–25) and some workshops are paid.",
         "cta": "View event"
-      }
-    },
-    {
-      "id": "kal-lisbon-draw-2612",
-      "cat": "air",
-      "region": "kr",
-      "type": "entry",
-      "title": "대한항공 리스본 이벤트, 해보고 싶은 것 고르면 기프트카드 추첨",
-      "reward": "추첨으로 대한항공 기프트카드 5만 원권 (100명)",
-      "desc": "대한항공과 포르투갈관광청 공동 프로모션 페이지에서 리스본에서 해보고 싶은 것(조명 산책, 크리스마스 마켓, 파두 공연, 크리스마스 디저트) 하나를 골라 응모해요. 항공권을 사지 않아도 대한항공 회원이면 누구나 응모할 수 있어요.",
-      "condition": "스카이패스 회원 가입과 개인정보 수집 동의가 필요하고 ID당 한 번만 응모할 수 있으며, 당첨자는 2027년 1월 14일에 발표해요.",
-      "start": "2026-11-25",
-      "end": "2026-12-31",
-      "added": "2026-12-26",
-      "url": "https://www.koreanair.com/contents/promotion/list/2026/lisbon1y3",
-      "cta": "응모하러 가기",
-      "abroad": true,
-      "en": {
-        "title": "Korean Air Lisbon event: pick what you'd do there for a gift card draw",
-        "reward": "Draw for a ₩50,000 Korean Air gift card (100 winners)",
-        "desc": "On the Korean Air × Visit Portugal promotion page, pick one thing you'd like to do in Lisbon (light walk, Christmas market, fado show or Christmas dessert) and enter. Any Korean Air member can enter without buying a ticket.",
-        "condition": "You need a SKYPASS account and must agree to data collection; one entry per ID, and winners are announced on 14 Jan 2027.",
-        "cta": "Enter now"
-      }
-    },
-    {
-      "id": "sg-mrsotong-jewel-landclaim-2612",
-      "cat": "sg",
-      "region": "sg",
-      "type": "free",
-      "title": "창이공항 이용객이면 주얼 미스터 소통 S$20 바우처 무료",
-      "reward": "주얼 창이공항 미스터 소통(Mr Sotong) 매장 S$20 쇼핑 바우처",
-      "desc": "12월 14~31일 창이공항으로 출국하거나 입국하는 사람은 온라인으로 등록한 뒤 주얼 창이공항 3층 미스터 소통 매장(#03-205)에서 S$20 쇼핑 바우처를 받을 수 있어요. 연말에 한국을 오가는 길에 들르기 좋아요.",
-      "condition": "기간 중 창이공항을 이용하는 승객만 받을 수 있고, 등록 완료 화면과 탑승권을 챙겨 가야 하며 바우처 사용 조건은 매장에서 확인해야 해요.",
-      "start": "2026-12-14",
-      "end": "2026-12-31",
-      "added": "2026-12-27",
-      "url": "https://www.jewelchangiairport.com/en/promotion/mr-sotong-grandopening.html",
-      "cta": "이벤트 보기",
-      "citizen_only": false,
-      "en": {
-        "title": "Flying via Changi? Get a free S$20 Mr Sotong voucher at Jewel",
-        "reward": "S$20 shopping voucher for the Mr Sotong store at Jewel Changi Airport",
-        "desc": "If you depart from or arrive at Changi Airport between 14 and 31 Dec, register online and collect a S$20 shopping voucher at the Mr Sotong store in Jewel Changi Airport (#03-205, Level 3). Handy if you're flying to or from Korea over the holidays.",
-        "condition": "Only for passengers travelling through Changi during this period; bring your registration confirmation and boarding pass, and check the voucher's terms of use in store.",
-        "cta": "View promotion"
       }
     },
     {
@@ -972,6 +442,124 @@
         ],
         "badge": "From 17 Dec",
         "cta": "View guide"
+      }
+    },
+    {
+      "id": "kakaobank-sebaetdon-2701",
+      "cat": "etc",
+      "region": "kr",
+      "type": "free",
+      "title": "카카오뱅크 새해 세뱃돈, 매일 봉투 열고 현금 받기",
+      "reward": "매일 랜덤 금액 현금, 황금봉투는 최대 5,000원",
+      "desc": "카카오뱅크 앱 이벤트 화면에서 '새해인사하기'를 누르면 하루 한 장씩 세뱃돈 봉투가 생기고, 열면 랜덤 금액이 바로 계좌로 들어와요. 친구가 공유한 링크로 들어가면 봉투가 한 장씩 늘어 하루 최대 3장까지 받을 수 있어요.",
+      "condition": "카카오뱅크 입출금통장이나 mini가 있는 만 14세 이상만 참여할 수 있고, 코카-콜라 행사 제품의 QR을 찍으면 하루 한 장(흰 봉투나 황금봉투)을 더 받아요.",
+      "start": "2026-12-31",
+      "end": "2027-02-09",
+      "added": "2027-01-01",
+      "url": "https://www.pointe.co.kr/news/articleView.html?idxno=90001",
+      "source_url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=99469",
+      "cta": "기사 보기",
+      "abroad": true,
+      "en": {
+        "title": "KakaoBank New Year money: open an envelope every day for cash",
+        "reward": "A random cash amount every day; gold envelopes pay up to ₩5,000",
+        "desc": "Tap 'Send New Year greetings' on the event screen in the KakaoBank app to get one envelope a day, and opening it drops a random amount straight into your account. Each friend's shared link you open adds another envelope, up to 3 a day.",
+        "condition": "Only for KakaoBank checking or mini account holders aged 14+; scanning the QR code on eligible Coca-Cola drinks gives one more envelope a day (white or gold).",
+        "cta": "Read article"
+      }
+    },
+    {
+      "id": "tossbank-applepay-cashback-2612",
+      "cat": "toss",
+      "region": "kr",
+      "type": "cond",
+      "title": "토스뱅크 체크카드로 애플페이 첫 결제하면 최대 3,000원",
+      "reward": "이미 있던 카드는 1,500원, 이벤트 기간에 새로 만든 카드는 3,000원 캐시백",
+      "desc": "토스뱅크 체크카드를 애플페이에 등록하고 1만 원 이상 첫 결제를 하면 카드에 연결된 계좌로 캐시백이 바로 들어와요. 해외 결제도 원화로 환산해 1만 원 이상이면 인정돼요.",
+      "condition": "1인 1회이고, 이벤트 전에 애플페이로 결제한 적이 있거나 모임카드·개인사업자 체크카드면 받을 수 없어요.",
+      "start": "2026-12-18",
+      "end": "2027-01-07",
+      "added": "2027-01-01",
+      "url": "https://www.ftoday.co.kr/news/articleView.html?idxno=372405",
+      "source_url": "https://economist.co.kr/article/view/ecn202612180038",
+      "cta": "기사 보기",
+      "abroad": true,
+      "en": {
+        "title": "Toss Bank check card: up to ₩3,000 back on your first Apple Pay payment",
+        "reward": "₩1,500 cashback for existing cards, ₩3,000 for cards newly issued during the event",
+        "desc": "Add your Toss Bank check card to Apple Pay and make a first payment of ₩10,000 or more, and the cashback lands in the linked account right away. Overseas payments count too if they come to ₩10,000 or more in won.",
+        "condition": "Once per person; not for anyone who paid with Apple Pay before the event, or for group or sole-proprietor check cards.",
+        "cta": "Read article"
+      }
+    },
+    {
+      "id": "hana-travelog-sebaetdon-2612",
+      "cat": "card",
+      "region": "kr",
+      "type": "cond",
+      "title": "하나 트래블로그 '트블세뱃돈', 환전할수록 하나머니",
+      "reward": "누적 환전액에 따라 최대 7,500 하나머니, 추첨 2,027명에게 2,027 하나머니",
+      "desc": "트래블로그에서 이벤트에 응모하고 환전하면 누적 30만 원부터 300만 원까지 구간을 넘을 때마다 복주머니로 하나머니를 쌓아줘요. 기간 중 5만 원 이상 환전한 사람 가운데 2,027명을 뽑아 2,027 하나머니를 더 줘요.",
+      "condition": "하나카드 트래블로그 이용자가 먼저 응모해야 하고, 2026년 7월 1일 이후 환전한 적이 없으면 1만 원 이상 환전할 때 1,000 하나머니를 더 받아요.",
+      "start": "2026-12-15",
+      "end": "2027-02-14",
+      "added": "2027-01-01",
+      "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=91564",
+      "source_url": "https://www.m-i.kr/news/articleView.html?idxno=2031764",
+      "cta": "기사 보기",
+      "abroad": true,
+      "en": {
+        "title": "Hana Travelog 'New Year money': earn Hana Money as you exchange",
+        "reward": "Up to 7,500 Hana Money by total exchanged; 2,027 Hana Money each for 2,027 drawn winners",
+        "desc": "Enter the event in Travelog and exchange currency, and each tier you pass from ₩300,000 up to ₩3,000,000 in total adds Hana Money as a lucky pouch. Among people who exchange ₩50,000 or more during the event, 2,027 are drawn for an extra 2,027 Hana Money.",
+        "condition": "Hana Card Travelog users must enter first; if you haven't exchanged since 1 Jul 2026, exchanging ₩10,000 or more earns an extra 1,000 Hana Money.",
+        "cta": "Read article"
+      }
+    },
+    {
+      "id": "npay-tmoney-charge-2612",
+      "cat": "npay",
+      "region": "kr",
+      "type": "cond",
+      "title": "모바일 티머니, 네이버페이머니로 첫 충전하면 1,000원 쿠폰",
+      "reward": "1,000원 충전 쿠폰, 자동충전까지 하면 추첨으로 1,000명에게 네이버페이 포인트 1만 원",
+      "desc": "모바일 티머니 앱에서 네이버페이머니로 1만 원 이상 처음 충전하면 다음 날 1,000원 충전 쿠폰을 줘요. 자동충전까지 설정하면 따로 응모하지 않아도 추첨 대상이 되고, 당첨 발표와 포인트 지급은 2월 25일이에요.",
+      "condition": "아이폰·안드로이드 모바일 티머니에서 네이버페이머니로 처음 충전하는 사람이 대상이고, 한국 교통카드라 한국에서 써야 해요.",
+      "end": "2027-01-13",
+      "added": "2027-01-01",
+      "url": "https://www.newsis.com/view/NISX20261218_0003915572",
+      "source_url": "https://digitalchosun.dizzo.com/site/data/html_dir/2026/12/18/2026121880033.html",
+      "cta": "기사 보기",
+      "abroad": false,
+      "en": {
+        "title": "Mobile T-money: ₩1,000 coupon for your first top-up with Naver Pay Money",
+        "reward": "₩1,000 top-up coupon; set up auto-charge for a draw of 1,000 winners getting ₩10,000 in Naver Pay points",
+        "desc": "Top up ₩10,000 or more with Naver Pay Money in the mobile T-money app for the first time and you get a ₩1,000 top-up coupon the next day. Set up auto-charge too and you're entered in the draw automatically, with winners announced and paid on 25 Feb.",
+        "condition": "For first-time Naver Pay Money top-ups on mobile T-money (iPhone or Android); it's a Korean transit card, so it's used in Korea.",
+        "cta": "Read article"
+      }
+    },
+    {
+      "id": "sg-jewel-pokemon-displays-2701",
+      "cat": "sg",
+      "region": "sg",
+      "type": "free",
+      "title": "주얼 창이 포켓몬 30주년 전시, 1월 31일까지 무료",
+      "reward": "3m 피카츄, 잠만보 존 등 포켓몬 전시와 포토존 무료 관람",
+      "desc": "주얼 창이공항 Forest Valley와 1·2층에 3m 피카츄, 잠만보 존, 파이리 발자국을 따라가면 나오는 리자몽 날개 같은 포켓몬 30주년 전시가 있어요. 크리스마스 행사가 끝난 뒤에도 1월 31일까지 매일 오전 10시~밤 11시에 볼 수 있어요.",
+      "condition": "공항 퍼블릭 구역이라 비행기를 타지 않아도 누구나 무료로 볼 수 있어요.",
+      "start": "2026-11-03",
+      "end": "2027-01-31",
+      "added": "2027-01-01",
+      "url": "https://www.changiairport.com/en/happenings/events-directory/pokemon-30th-anniversary-pokexciting-and-pokegenic-displays.html",
+      "cta": "이벤트 보기",
+      "citizen_only": false,
+      "en": {
+        "title": "Pokémon 30th anniversary displays at Jewel Changi, free until 31 Jan",
+        "reward": "Free Pokémon displays and photo spots, including a 3m Pikachu and a Snorlax Zone",
+        "desc": "Jewel Changi Airport's Forest Valley and Levels 1–2 have Pokémon 30th anniversary displays such as a 3m Pikachu, a Snorlax Zone and a Charmander footprint trail leading to Charizard's wings. They stay up after the Christmas events end, daily from 10am to 11pm until 31 Jan.",
+        "condition": "It's in the airport's public area, so anyone can visit for free without a flight.",
+        "cta": "View event"
       }
     }
   ],
