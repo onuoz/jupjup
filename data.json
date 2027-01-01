@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updated": "2027-01-01T00:34:56+08:00",
+  "updated": "2027-01-02T00:35:45+08:00",
   "deals": [
     {
       "id": "kosaf-scholarship-2027-1-2611",
@@ -356,38 +356,6 @@
       }
     },
     {
-      "id": "kal-fuel-surcharge-2701",
-      "cat": "air",
-      "region": "kr",
-      "type": "info",
-      "title": "1월 1일 발권분부터 국제선 유류할증료 크게 내려요",
-      "desc": "대한항공 한국 출발 국제선 유류할증료가 2027년 1월 1일 발권분부터 모든 노선에서 내려요. 탑승일이 아니라 발권일 기준이라, 급하지 않은 항공권은 1월 1일 이후에 사는 게 유리해요.",
-      "points": [
-        "인천-싱가포르·방콕·괌 편도 169,600원 → 102,500원 (왕복 134,200원 차이)",
-        "인천-도쿄·오사카 편도 69,500원 → 46,600원, 후쿠오카 50,800원 → 34,600원",
-        "인천-런던·파리·LA 편도 336,400원 → 232,900원",
-        "이미 산 항공권은 할증료가 내려도 차액을 돌려주지 않아요",
-        "싱가포르 등 해외 출발 항공권은 금액이 따로 정해져요"
-      ],
-      "end": "2027-01-01",
-      "added": "2026-12-28",
-      "url": "https://www.koreanair.com/contents/footer/customer-support/notice/2027/2701-infuel",
-      "cta": "공지 보기",
-      "abroad": true,
-      "en": {
-        "title": "International fuel surcharges drop sharply for tickets issued from 1 Jan",
-        "desc": "Korean Air's fuel surcharges on international flights departing Korea fall on every route for tickets issued from 1 Jan 2027. The ticketing date counts, not the flight date, so if your trip isn't urgent it pays to buy on or after 1 Jan.",
-        "points": [
-          "Incheon–Singapore/Bangkok/Guam one way: ₩169,600 → ₩102,500 (₩134,200 less for a round trip)",
-          "Incheon–Tokyo/Osaka one way: ₩69,500 → ₩46,600; Fukuoka: ₩50,800 → ₩34,600",
-          "Incheon–London/Paris/LA one way: ₩336,400 → ₩232,900",
-          "Tickets you've already bought don't get a refund of the difference",
-          "Tickets departing from Singapore or elsewhere abroad have separate surcharge amounts"
-        ],
-        "cta": "Read notice"
-      }
-    },
-    {
       "id": "sg-light-to-night-2027-2612",
       "cat": "sg",
       "region": "sg",
@@ -560,6 +528,101 @@
         "desc": "Jewel Changi Airport's Forest Valley and Levels 1–2 have Pokémon 30th anniversary displays such as a 3m Pikachu, a Snorlax Zone and a Charmander footprint trail leading to Charizard's wings. They stay up after the Christmas events end, daily from 10am to 11pm until 31 Jan.",
         "condition": "It's in the airport's public area, so anyone can visit for free without a flight.",
         "cta": "View event"
+      }
+    },
+    {
+      "id": "skt-troaming-trip-npay-2612",
+      "cat": "npay",
+      "region": "kr",
+      "type": "free",
+      "title": "SKT 고객, 해외여행 일정만 등록하면 네이버페이 포인트",
+      "reward": "선착순 10만 명에게 네이버페이 포인트 랜덤 최대 1만 원",
+      "desc": "SKT 이벤트 페이지에서 갈 나라와 출발일, 동행 유형만 입력하면 선착순 10만 명에게 네이버페이 포인트를 랜덤으로 바로 줘요. 바로 로밍 요금제를 처음 쓰면 1만 포인트를 더 주고, 매달 3명을 뽑아 100만 포인트도 줘요.",
+      "condition": "만 14세 이상 SKT 고객만 참여할 수 있고, 출발일이 3월 31일까지인 여행이어야 하며 선착순이 끝나면 즉시 지급은 멈춰요.",
+      "start": "2026-12-07",
+      "end": "2027-01-31",
+      "added": "2027-01-02",
+      "url": "https://troaming-event.co.kr/mytrip/",
+      "source_url": "https://news.sktelecom.com/233612",
+      "cta": "일정 등록하러 가기",
+      "abroad": true,
+      "en": {
+        "title": "SKT customers: register a trip abroad and get Naver Pay points",
+        "reward": "Random Naver Pay points up to ₩10,000 for the first 100,000 people",
+        "desc": "Enter your destination, departure date and who you're travelling with on SKT's event page, and the first 100,000 people get random Naver Pay points right away. First-time users of the baro roaming plan get another 10,000 points, and 3 people are drawn each month for 1,000,000 points.",
+        "condition": "Only for SKT customers aged 14+, for trips departing by 31 Mar; instant points stop once the first 100,000 are reached.",
+        "cta": "Register your trip"
+      }
+    },
+    {
+      "id": "sg-esplanade-all-things-new-2701",
+      "cat": "sg",
+      "region": "sg",
+      "type": "free",
+      "title": "에스플러네이드 'All Things New', 1월 한 달 무료 공연",
+      "reward": "떠오르는 현지 아티스트들의 무료 공연 관람",
+      "desc": "에스플러네이드가 1월 한 달 동안 새 출발을 주제로 신예 아티스트들의 무료 공연 시리즈를 열어요. 저녁마다 실내 콘코스나 바닷가 야외극장에서 45분 안팎의 공연이 이어져요.",
+      "condition": "누구나 무료로 볼 수 있고, 날짜별 공연과 장소는 공식 페이지에서 확인해요.",
+      "start": "2027-01-01",
+      "end": "2027-01-31",
+      "added": "2027-01-02",
+      "url": "https://www.esplanade.com/whats-on/festivals-and-series/all-things-new/2027",
+      "source_url": "https://www.esplanade.com/whats-on/festivals-and-series",
+      "cta": "공연 일정 보기",
+      "citizen_only": false,
+      "en": {
+        "title": "Esplanade 'All Things New': free concerts all January",
+        "reward": "Free shows by up-and-coming local artists",
+        "desc": "Esplanade runs a month-long series of free concerts in January, featuring fresh faces stepping into what's next. Shows of about 45 minutes run in the evenings at the indoor Concourse or the waterfront Outdoor Theatre.",
+        "condition": "Free for everyone; check the official page for each day's show and venue.",
+        "cta": "See the line-up"
+      }
+    },
+    {
+      "id": "sg-verse-2027-2701",
+      "cat": "sg",
+      "region": "sg",
+      "type": "free",
+      "title": "아츠하우스 문학축제 VERSE 2027, 금·토 무료 프로그램",
+      "reward": "전시, 잔디밭 독서, 라이브 드로잉, 팝업 서점 같은 무료 프로그램",
+      "desc": "옛 국회의사당 건물인 아츠하우스에서 싱가포르 문학을 주제로 한 축제가 열려요. 금·토요일마다 전시와 잔디밭 독서, 라이브 드로잉, 팝업 서점 같은 무료 프로그램을 즐길 수 있어요.",
+      "condition": "보드게임·타로 같은 일부 프로그램은 유료라서 무료로 표시된 것만 골라서 가요.",
+      "start": "2027-01-15",
+      "end": "2027-01-30",
+      "added": "2027-01-02",
+      "url": "https://artshousegroup.sg/verse-2027",
+      "cta": "프로그램 보기",
+      "citizen_only": false,
+      "en": {
+        "title": "VERSE 2027 literary festival at The Arts House: free Fri–Sat programmes",
+        "reward": "Free exhibitions, reading on the lawn, live drawing and a pop-up bookstore",
+        "desc": "The Arts House at the Old Parliament hosts a festival celebrating Singapore literature. Every Friday and Saturday you can enjoy free programmes such as exhibitions, reading on the lawn, live drawing and a pop-up bookstore.",
+        "condition": "Some programmes, such as the board game and tarot sessions, are paid, so pick the ones marked free.",
+        "cta": "See programmes"
+      }
+    },
+    {
+      "id": "sg-cx-rewarding-journeys-2611",
+      "cat": "air",
+      "region": "sg",
+      "type": "cond",
+      "title": "캐세이퍼시픽 Rewarding Journeys, 미션 깨고 보너스 마일과 항공 바우처",
+      "reward": "미션별 보너스 최대 6,000 아시아 마일즈, 달성 개수에 따라 US$10~500 항공 바우처",
+      "desc": "캠페인에 등록하고 마일 적립, Asia Miles 앱 체크인, 항공권 구매 같은 7가지 미션을 하면 미션마다 보너스 마일을 줘요. 두 가지 이상 달성하면 개수에 따라 US$10부터 US$500까지 항공 바우처도 받아요.",
+      "condition": "홍콩·필리핀 밖에 사는 캐세이 회원이 먼저 등록해야 하고, 앱 체크인(50마일)처럼 무료 미션도 있지만 대부분은 적립이나 결제가 필요해요.",
+      "start": "2026-11-16",
+      "end": "2027-01-16",
+      "added": "2027-01-02",
+      "url": "https://www.cathaypacific.com/cx/en_US/membership/campaigns/row-rewarding-journeys.html",
+      "source_url": "https://milelion.com/2026/11/17/cathay-pacific-rewarding-journeys-earn-up-to-6000-bonus-asia-miles-and-a-us500-flight-voucher/",
+      "cta": "캠페인 보기",
+      "citizen_only": false,
+      "en": {
+        "title": "Cathay Pacific Rewarding Journeys: complete goals for bonus miles and a flight voucher",
+        "reward": "Up to 6,000 bonus Asia Miles across goals, plus a US$10–500 flight voucher by goals completed",
+        "desc": "Register for the campaign and complete any of 7 goals, such as earning miles, checking in on the Asia Miles app or booking a flight, to get bonus miles for each. Complete two or more and you also get a flight voucher from US$10 up to US$500, depending on how many.",
+        "condition": "Cathay members living outside Hong Kong and the Philippines must register first; some goals are free, like the app check-in (50 miles), but most need earning or spending.",
+        "cta": "View campaign"
       }
     }
   ],
